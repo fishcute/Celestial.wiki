@@ -1,4 +1,4 @@
-Dimensions can be registered in [`dimensions.json`](https://github.com/fishcute/Celestial/wiki/Dimensions.json)
+Dimensions can be registered in [`dimensions.json`](https://github.com/fishcute/Celestial/wiki/JSON-Files#dimensionsjson)
 
 ***
 
