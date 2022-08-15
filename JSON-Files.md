@@ -22,6 +22,6 @@ This is the file that will allow you to register skies for specific dimensions.
 ### Entries:
 - `sky_objects`, _String list_: The list of all celestial objects to be rendered.
 - `render_type`, _String_: The way the sky will be rendered.
-- `skybox_texture, _String_`: The file path for the texture of the skybox, if using skybox sky rendering.
+- `skybox_texture`, _String_: The file path for the texture of the skybox, if using skybox sky rendering.
 - `environment`, _JSON Object_: Details for environment rendering.
 - `stars`, _JSON Object_: Details for star rendering.
