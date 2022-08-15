@@ -5,3 +5,15 @@ A Minecraft mod for Fabric that allows you to customize the sky.
 ***
 
 This will go over how to create your own resource pack for Celestial.
+
+[Creating the `dimension.json`](https://github.com/fishcute/Celestial/wiki/JSON-Files#dimensionsjson)
+
+[Adding dimension entries](https://github.com/fishcute/Celestial/wiki/Dimension-Entry)
+
+[Creating the `sky.json` for a dimension](https://github.com/fishcute/Celestial/wiki/JSON-Files#skyjson)
+
+[Changing environment details](https://github.com/fishcute/Celestial/wiki/Environment-Details)
+
+[Changing star details](https://github.com/fishcute/Celestial/wiki/Star-Details)
+
+[Adding a celestial object](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry)
