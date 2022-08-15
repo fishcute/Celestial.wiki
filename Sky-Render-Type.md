@@ -1,5 +1,7 @@
 The sky render type can be set in [`sky.json`](https://github.com/fishcute/Celestial/wiki/JSON-Files#skyjson).
 
+***
+
 ### Render types
 Currently, there are two sky render types:
 - `normal`: Renders the sky like the overworld.
