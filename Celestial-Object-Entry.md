@@ -8,10 +8,10 @@ Celestial objects are things that are rendered in the sky. The vanilla sun and m
 
 ### Entries:
 - `texture`, _String_: The file path to the texture of the object.
-- `display`, _JSON Object_: Details for display.
+- `display`, _JSON Object_: Details for display. [[More details]](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#display)
 - `rotation`, _JSON Object_: Controls the rotation of the object. [[More details]](https://github.com/fishcute/Celestial/wiki/Rotation)
-- `properties`, _JSON Object_: Object properties.
-- `populate`, _JSON Object_: Controls the populate feature for the object.
+- `properties`, _JSON Object_: Object properties. [[More details]](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#properties)
+- `populate`, _JSON Object_: Controls the populate feature for the object. [[More details]](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#populate)
 
 ***
 
@@ -40,14 +40,14 @@ Extra miscellaneous properties for objects
 
 ***
 
-## Populate
+# Populate
 
 Allows for multiple duplicate objects to be rendered in different places, scales, and rotations. If enabled, the `display` and `rotation` categories will be ignored.
 
 ### Entries:
 - `count`, _Integer_: Number of objects to create.
-- `rotation`, _JSON Object_: Rotation of objects in sky. Unlike normal rotation entries, this has different possible values.
-- `display`, _JSON Object_: Controls what the objects will look like.
+- `rotation`, _JSON Object_: Rotation of objects in sky. Unlike normal rotation entries, this has different possible values. [[More details]](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#rotation-populate)
+- `display`, _JSON Object_: Controls what the objects will look like. [[More details]](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#display-populate)
 
 ## Rotation (Populate)
 
