@@ -1,0 +1,10 @@
+The environment details section in [`sky.json`](https://github.com/fishcute/Celestial/wiki/JSON-Files#skyjson) allows resource packs to change environmental details, such as fog, sky colors, and other various things.
+
+***
+
+### Entries:
+- `rotation`, _JSON Object_: Controls the rotation of the stars.
+- `count`, _Integer_: Number of stars in the sky.
+- `min_size`, _Float_: Minimum size of stars.
+- `max_size`, _Float_: Maximum size of stars.
+- `colors`, _String list_: List of hex colors of stars.
