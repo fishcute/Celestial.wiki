@@ -25,5 +25,5 @@ This is the file that will allow you to register skies for specific dimensions.
 - `sky_objects`, _String list_: The list of all celestial objects to be rendered.
 - `render_type`, _String_: The way the sky will be rendered. [[More details]](https://github.com/fishcute/Celestial/wiki/Sky-Render-Type#render-types)
 - `skybox_texture`, _String_: The file path for the texture of the skybox, if using skybox sky rendering. [[More details]](https://github.com/fishcute/Celestial/wiki/Sky-Render-Type#skybox)
-- `environment`, _JSON Object_: Details for environment rendering.
+- `environment`, _JSON Object_: Details for environment rendering. [[More details]](https://github.com/fishcute/Celestial/wiki/Environment-Details#fog-details)
 - `stars`, _JSON Object_: Details for star rendering.
