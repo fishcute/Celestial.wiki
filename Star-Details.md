@@ -3,7 +3,7 @@ The environment details section in [`sky.json`](https://github.com/fishcute/Cele
 ***
 
 ### Entries:
-- `rotation`, _JSON Object_: Controls the rotation of the stars.
+- `rotation`, _JSON Object_: Controls the rotation of the stars. [[More details]](https://github.com/fishcute/Celestial/wiki/Rotation)
 - `count`, _Integer_: Number of stars in the sky.
 - `min_size`, _Float_: Minimum size of stars.
 - `max_size`, _Float_: Maximum size of stars.
