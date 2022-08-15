@@ -18,4 +18,8 @@ This will go over how to create your own resource pack for Celestial.
 
 [Adding a celestial object](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry)
 
+Download the template resource pack [here](https://github.com/fishcute/Celestial/raw/main/TemplateResourcePack.zip)
+
+The template resource pack includes all vanilla features, and allows for them to be customized too.
+
 Confused, or don't know what to do? ~~Check out the demo packs~~ (Doesn't exist yet, sorry)
