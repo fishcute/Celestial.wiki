@@ -24,6 +24,9 @@ Celestial objects are things that are rendered in the sky. The vanilla sun and m
 - `pos_z`, _Equation_: Added position Z of the object.
 - `distance`, _Equation_: Distance of the object to the camera.
 
+Variables for `pos_x`, `pos_y`, and `pos_z`:
+- #skyAngle: Angle of the sky out of 360°
+
 ***
 
 ## Properties
