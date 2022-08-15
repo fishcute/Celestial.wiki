@@ -8,8 +8,8 @@ The environment details section in [`sky.json`](https://github.com/fishcute/Cele
 - `twilight_color`, _String_: The hex color of sunrises/sunsets.
 - `twilight_alpha`, _Equation_: The alpha value of sunrises/sunsets.
 - `sky_darkness`, _Equation_: How much darkness should be added to the sky/fog color.
-- `clouds`, _JSON Object_: Details for cloud rendering.
-- `fog`, _JSON Object_: Details for fog rendering.
+- `clouds`, _JSON Object_: Details for cloud rendering. [[More details]](https://github.com/fishcute/Celestial/wiki/Environment-Details#cloud-details)
+- `fog`, _JSON Object_: Details for fog rendering. [[More details]](https://github.com/fishcute/Celestial/wiki/Environment-Details#fog-details)
 
 ***
 
