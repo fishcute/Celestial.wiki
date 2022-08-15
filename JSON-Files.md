@@ -1,5 +1,7 @@
 All the JSON files that are used.
 
+***
+
 ## dimensions.json
 
 This is the file that will allow you to register skies for specific dimensions.
