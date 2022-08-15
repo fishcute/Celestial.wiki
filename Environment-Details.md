@@ -10,3 +10,20 @@ The environment details section in [`sky.json`](https://github.com/fishcute/Cele
 - `sky_darkness`, _Equation_: How much darkness should be added to the sky/fog color.
 - `clouds`, _JSON Object_: Details for cloud rendering.
 - `fog`, _JSON Object_: Details for fog rendering.
+
+***
+
+## Cloud Details
+
+### Entries:
+- `height`, _Integer_: The y-level of clouds.
+- `color`, _String_: The hex color of clouds.
+
+***
+
+## Fog Details
+
+### Entries:
+- `has_thick_fog`, _Boolean_: Use nether fog.
+- `fog_start`, _Equation_: The start distance of fog. Will not have an affect if `has_thick_fog` is enabled.
+- `fog_end`, _Equation_: The end distance of fog. Will not have an affect if `has_thick_fog` is enabled.
