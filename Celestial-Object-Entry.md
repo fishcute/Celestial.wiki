@@ -24,6 +24,8 @@ Celestial objects are things that are rendered in the sky. The vanilla sun and m
 - `pos_z`, _Equation_: Added position Z of the object.
 - `distance`, _Equation_: Distance of the object to the camera.
 
+***
+
 ## Properties
 
 Extra miscellaneous properties for objects
@@ -36,3 +38,39 @@ Extra miscellaneous properties for objects
 - `blue`, _Equation_: Amount of blue in object texture.
 - `alpha`, _Equation_: Alpha of object.
 
+***
+
+## Populate
+
+Allows for multiple duplicate objects to be rendered in different places, scales, and rotations. If enabled, the `display` and `rotation` categories will be ignored.
+
+### Entries:
+- `count`, _Integer_: Number of objects to create.
+- `rotation`, _JSON Object_: Rotation of objects in sky. Unlike normal rotation entries, this has different possible values.
+- `display`, _JSON Object_: Controls what the objects will look like.
+
+## Rotation (Populate)
+
+Values from the original `rotation` category will be added onto these values.
+
+### Entries:
+- `min_degrees_x`, _Float_: The minimum degrees X objects can have.
+- `max_degrees_x`, _Float_: The minimum degrees X objects can have.
+- `min_degrees_y`, _Float_: The minimum degrees Y objects can have.
+- `max_degrees_y`, _Float_: The minimum degrees Y objects can have.
+- `min_degrees_z`, _Float_: The minimum degrees Z objects can have.
+- `max_degrees_z`, _Float_: The minimum degrees Z objects can have.
+
+## Display (Populate)
+
+### Entries:
+- `min_scale`, _Float_: The minimum degrees X objects can have.
+- `max_scale`, _Float_: The minimum degrees X objects can have.
+- `min_pos_x`, _Float_: The minimum added position X the object can have.
+- `max_pos_x`, _Float_: The maximum added position X the object can have.
+- `min_pos_y`, _Float_: The minimum added position Y the object can have.
+- `max_pos_y`, _Float_: The maximum added position Y the object can have.
+- `min_pos_z`, _Float_: The minimum added position Z the object can have.
+- `max_pos_z`, _Float_: The maximum added position Z the object can have.
+- `min_distance`, _Float_: The minimum distance to the camera the object can have.
+- `max_distance`, _Float_: The maximum distance to the camera the object can have.
