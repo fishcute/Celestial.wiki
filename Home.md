@@ -24,4 +24,4 @@ Download the template resource pack [here](https://github.com/fishcute/Celestial
 
 The template resource pack includes all vanilla features, and allows for them to be customized too.
 
-Confused, or don't know what to do? ~~Check out the demo packs~~ (Doesn't exist yet, sorry)
+Confused, or don't know what to do? [Check out the demo packs](https://www.curseforge.com/minecraft/texture-packs/celestial-demo-packs)
