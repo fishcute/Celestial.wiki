@@ -8,6 +8,7 @@ Celestial objects are things that are rendered in the sky. The vanilla sun and m
 
 ### Entries:
 - `texture`, _String_: The file path to the texture of the object.
+- `solid_color`, _String_: Renders the object as a solid color (the color inputted here). If `texture` has a value, this will be ignored.
 - `display`, _JSON Object_: Details for display. [[More details]](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#display)
 - `rotation`, _JSON Object_: Controls the rotation of the object. [[More details]](https://github.com/fishcute/Celestial/wiki/Rotation)
 - `properties`, _JSON Object_: Object properties. [[More details]](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#properties)
