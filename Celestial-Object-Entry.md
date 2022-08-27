@@ -50,6 +50,9 @@ Allows for multiple duplicate objects to be rendered in different places, scales
 - `count`, _Integer_: Number of objects to create.
 - `rotation`, _JSON Object_: Rotation of objects in sky. Unlike normal rotation entries, this has different possible values. [[More details]](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#rotation-populate)
 - `display`, _JSON Object_: Controls what the objects will look like. [[More details]](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#display-populate)
+- `per_object_calculations`: Determines if the rotation, position, etc. are calculated for each populate object.\*
+
+_\* As of the 1.2 update, the rotation, position, and other things are calculated once, and applied to every single populate object. With `per_object_calculations`, the rotation, position, and other things are calculated for each populate object._
 
 ## Rotation (Populate)
 
