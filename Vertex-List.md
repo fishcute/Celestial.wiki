@@ -20,6 +20,7 @@ All values support [equation](https://github.com/fishcute/Celestial/wiki/Equatio
 ### Examples
 
 Renders a square with a texture.
+
 `"vertex": [
 	"10, 50, -10 : 0, 0",
 	"10, 50, 10 : 0, 1",
@@ -28,6 +29,7 @@ Renders a square with a texture.
 ]`
 
 Renders a triangle with a texture.
+
 `"vertex": [
 	"10, 10, -10 : 0, 0",
 	"10, 10, 10 : 0, 1",
@@ -36,6 +38,7 @@ Renders a triangle with a texture.
 ]`
 
 Renders a square without a texture.
+
 `"vertex": [
 	"10, 50, -10",
 	"10, 50, 10",
