@@ -14,9 +14,12 @@ This will go over how to create your own resource pack for Celestial.
 
 [Changing environment details](https://github.com/fishcute/Celestial/wiki/Environment-Details)
 
-[Changing star details (Removed)](https://github.com/fishcute/Celestial/wiki/Star-Details)
-
 [Adding a celestial object](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry)
+
+***
+
+Out of date Wiki Pages:
+
 
 ***
 
