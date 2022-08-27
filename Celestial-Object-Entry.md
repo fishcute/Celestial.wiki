@@ -39,6 +39,7 @@ Extra miscellaneous properties for objects
 - `green`, _Equation_: Amount of green in object texture.
 - `blue`, _Equation_: Amount of blue in object texture.
 - `alpha`, _Equation_: Alpha of object.
+- `ignore_fog`, _Boolean_: Determines if the object should render with fog applied.
 
 ***
 
