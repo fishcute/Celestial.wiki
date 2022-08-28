@@ -33,7 +33,7 @@ Celestial objects are things that are rendered in the sky. The vanilla sun and m
 Extra miscellaneous properties for objects
 
 ### Entries:
-- `has_moon_phases`, _Boolean_: Determines if the object has moon phases. Texture should be formatted like vanilla `moon_phases` texture.
+- `has_moon_phases`, _Boolean_: Determines if the object has moon phases. Texture should be formatted like vanilla moon_phases texture.
 - `moon_phase`, _Equation_: The moon phase of the object. Only works if `has_moon_phase` is enabled.
 - `is_solid`, _Boolean_: Determines if other objects can render through the object. Removes alpha from the object too.
 - `red`, _Equation_: Amount of red in object texture.
