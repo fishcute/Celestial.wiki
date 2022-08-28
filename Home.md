@@ -24,7 +24,7 @@ Out of date Wiki Pages:
 
 ***
 
-Download the template resource pack [here](https://github.com/fishcute/Celestial/raw/main/TemplateResourcePack.zip)
+Download the template resource pack [here](https://github.com/fishcute/Celestial/raw/forgefabric-1.2-1.19/TemplateResourcePack1.2.zip)
 
 The template resource pack includes all vanilla features, and allows for them to be customized too.
 
