@@ -29,7 +29,7 @@ Equations also have some variables that can be used:
 - #random: Returns a random double from 0 to 1
 - #skyAngle: Angle of the sky (Max angle is 360°)
 
-Special varibles:
+Special variables:
 
 - #isUsing(<item>): Checks if the player is holding right-click with an item. Returns 1 if true, and returns 0 if false.
 - #isHolding(<item>): Checks if the player is holding an item. Returns 1 if true, and returns 0 if false.
