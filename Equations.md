@@ -23,10 +23,23 @@ Equations also have some variables that can be used:
 - #tickDelta: Tick delta of the world
 - #dayLight: Day light
 - #rainGradient: How faded in precipitation is
-- #isUsingSpyglass: Checks if the player is using a spyglass
 - #isSubmerged: Checks if the player is submerged in water
 - #getTotalTime: Gets the total time of the world
+- #getDayTime: Gets the time of the day
 - #random: Returns a random double from 0 to 1
 - #skyAngle: Angle of the sky (Max angle is 360°)
+
+Special varibles:
+
+- #isUsing(<item>): Checks if the player is holding right-click with an item. Returns 1 if true, and returns 0 if false.
+- #isHolding(<item>): Checks if the player is holding an item. Returns 1 if true, and returns 0 if false.
+
+#isUsing() and #isHolding() must have an item ID in the parenthesis. A namespace can be included (minecraft:), and items from other mods can be used.
+Examples for #isUsing() and #isHolding(): 
+#isUsing(minecraft:spyglass)
+#isUsing(stick)
+#isUsing(botania:tiny_potato)
+#isHolding(minecraft:air)
+#isHolding(diamond_sword)
 
 Some equations can also have unique variables for their own cases.
