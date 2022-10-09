@@ -23,7 +23,7 @@ Equations also have some variables that can be used:
 - #tickDelta: Tick delta of the world
 - #dayLight: Day light
 - #rainGradient: How faded in precipitation is
-- #isSubmerged: Checks if the player is submerged in water
+- #isSubmerged: Checks if the player is submerged in water. Returns 1 if true, and 0 if false.
 - #getTotalTime: Gets the total time of the world
 - #getDayTime: Gets the time of the day
 - #random: Returns a random double from 0 to 1
