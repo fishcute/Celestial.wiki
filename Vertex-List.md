@@ -28,7 +28,7 @@ Renders a square with a texture.
 	"-10, 50, -10 : 1, 0"
 ]`
 
-Renders a triangle with a texture.
+Renders a right triangle with a texture.
 
 `"vertex": [
 	"10, 10, -10 : 0, 0",
