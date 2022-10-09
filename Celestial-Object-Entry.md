@@ -71,8 +71,8 @@ Values from the original `rotation` category will be added onto these values.
 ## Display (Populate)
 
 ### Entries:
-- `min_scale`, _Float_: The minimum degrees X objects can have.
-- `max_scale`, _Float_: The minimum degrees X objects can have.
+- `min_scale`, _Float_: The minimum scale objects can have.
+- `max_scale`, _Float_: The maximum scale objects can have.
 - `min_pos_x`, _Float_: The minimum added position X the object can have.
 - `max_pos_x`, _Float_: The maximum added position X the object can have.
 - `min_pos_y`, _Float_: The minimum added position Y the object can have.
