@@ -39,14 +39,9 @@ Special variables:
 Examples for #isUsing() and #isHolding(): 
 
 - #isUsing(minecraft:spyglass)
-
 - #isUsing(stick)
-
 - #isUsing(botania:tiny_potato)
-
 - #isHolding(minecraft:air)
-
 - #isHolding(diamond_sword)
-
 
 Some equations can also have unique variables for their own cases.
