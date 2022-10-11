@@ -18,7 +18,7 @@ This will go over how to create your own resource pack for Celestial.
 
 ***
 
-Out of date Wiki Pages:
+Outdated Wiki Pages:
 
 [Changing star details (1.0.1-)](https://github.com/fishcute/Celestial/wiki/%5BRemoved%5D-Star-Details)
 
