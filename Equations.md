@@ -36,10 +36,16 @@ Special variables:
 
 #isUsing() and #isHolding() must have an item ID in the parenthesis. A namespace can be included (minecraft:), and items from other mods can be used.
 Examples for #isUsing() and #isHolding(): 
+
 #isUsing(minecraft:spyglass)
+
 #isUsing(stick)
+
 #isUsing(botania:tiny_potato)
+
 #isHolding(minecraft:air)
+
 #isHolding(diamond_sword)
+
 
 Some equations can also have unique variables for their own cases.
