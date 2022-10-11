@@ -35,17 +35,18 @@ Special variables:
 - #isHolding(<item>): Checks if the player is holding an item. Returns 1 if true, and returns 0 if false.
 
 #isUsing() and #isHolding() must have an item ID in the parenthesis. A namespace can be included (minecraft:), and items from other mods can be used.
+
 Examples for #isUsing() and #isHolding(): 
 
-#isUsing(minecraft:spyglass)
+- #isUsing(minecraft:spyglass)
 
-#isUsing(stick)
+- #isUsing(stick)
 
-#isUsing(botania:tiny_potato)
+- #isUsing(botania:tiny_potato)
 
-#isHolding(minecraft:air)
+- #isHolding(minecraft:air)
 
-#isHolding(diamond_sword)
+- #isHolding(diamond_sword)
 
 
 Some equations can also have unique variables for their own cases.
