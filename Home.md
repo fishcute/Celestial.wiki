@@ -30,4 +30,4 @@ The template resource pack includes all vanilla features, and allows for them to
 
 Confused, or don't know what to do? [Check out the demo packs](https://www.curseforge.com/minecraft/texture-packs/celestial-demo-packs)
 
-If you need assistance, or have a question about something, feel free to [join the discord](https://discord.gg/9KsHkDE6u2).
+If you need assistance, or have a question about something, feel free to [ask on the discord](https://discord.gg/9KsHkDE6u2).
