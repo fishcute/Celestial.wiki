@@ -30,4 +30,4 @@ The environment details section in [`sky.json`](https://github.com/fishcute/Cele
 
 Variables for `fog_start` and `fog_end`:
 - #viewDistance: Render distance
-- #minViewDistance: Math.min(viewDistance, 192.0). This is probably not very useful, so it will most likely get removed in the future, as it can be replicated using current equation functions.
+- #minViewDistance: Math.min(viewDistance, 192.0). [May be removed in a future update]
