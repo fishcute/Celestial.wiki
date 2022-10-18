@@ -1,0 +1,50 @@
+Custom variables allow you to decrease the number of calculations made, and make things look cleaner.
+
+***
+
+Custom variables can be registered in `variables.json` (Page on this coming soon).
+In this JSON file, you can register custom variables that you can use in equations.
+
+### Entries:
+- `variables`, _JSON Object list_: The list of variables to register
+
+Example:
+```
+"variables": [
+  	{
+		"name": "variableA",
+		"value": "#skyAngle / 2"
+	},
+	{
+		"name": "isUsingRangedWeapon",
+		"value": "(#isUsing(bow) | #isUsing(crossbow)) | #isUsing(trident)",
+		"update_frequency": 1
+	},
+	{
+		"name": "incrementValue",
+		"value": "#incrementValue + 1",
+		"update_frequency": 20
+	}
+]
+```
+This will create three variables. 
+- The first variable is named "variableA", and it will return the angle of the sky divided by two.
+- The second variable is named "isUsingRangedWeapon", and will return whether or not the player is using a bow, a crossbow, or a trident.
+- The third variable is named "incrementValue", and every second it will increment its value by 1.
+
+## Variable
+
+Allows you to store values and make equations look more organized.
+
+***
+
+Variables will only be updated once per tick (unless the update_frequency value is greater than 0, then it will be updated after a number of ticks have passed).
+
+Variables can be registered in the `variables` list.
+
+[Pre-existing variables](https://github.com/fishcute/Celestial/wiki/Equations#variables) cannot be overridden. If a variable is named after a pre-existing variable, it will return the value of the pre-existing variable.
+
+### Entries:
+- `name`, _String_: The name of the variable. Does not need to include a # at the start. Example: If the variable name is "getObjectAlpha", the usable variable will be named "#getObjectAlpha".
+- `value`, _Equation_: The value of the variable. Can include other custom variables and itself.
+- `update_frequency`, _Integer_: How often the value of the variable will be updated (Higher values will make the variable update less frequently, but will improve performance).
