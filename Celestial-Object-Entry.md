@@ -32,7 +32,7 @@ Celestial objects are things that are rendered in the sky. The vanilla sun and m
 ## Object types
 
 ### `skybox`: 
-Renders the object as a skybox.
+Renders the object as a [skybox](https://github.com/fishcute/Celestial/wiki/Skybox-Objects).
 ### Entries:
 - `texture`, _String_: Texture of the skybox (Optional).
 
