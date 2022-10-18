@@ -8,7 +8,7 @@ Color entries can be formatted in two ways:
 
 `(name): {}`
 
-The first method of formatting color entries allows you to set a simple color that won't be changed in any way. This method can be better for performance.
+The first method of formatting color entries allows you to set a simple color that won't be changed in any way. This method will usually be better for performance.
 
 The second method allows for changing colors and more complicated things.
 
@@ -41,7 +41,7 @@ Example:
 }
 ```
 
-This would render the sky as white in the morning, and slowly get more red. If the player is holding a block of stone, the sky will turn blue.
+This would render the sky as white in the morning, and slowly turn more red as time goes on. If the player is holding a block of stone, the sky will turn blue.
 
 ## Color Override
 
