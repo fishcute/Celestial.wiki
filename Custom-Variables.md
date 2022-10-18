@@ -48,3 +48,27 @@ Variables can be registered in the `variables` list.
 - `name`, _String_: The name of the variable. Does not need to include a # at the start. Example: If the variable name is "getObjectAlpha", the usable variable will be named "#getObjectAlpha".
 - `value`, _Equation_: The value of the variable. Can include other custom variables and itself.
 - `update_frequency`, _Integer_: How often the value of the variable will be updated (Higher values will make the variable update less frequently, but will improve performance).
+
+### Incremental Values
+Custom variables can have an incremental value. This can be achieved by including a variable in it's own value.
+
+As an example, say we have a variable named "moonRotation". In order to make this variable have an incremental value, the variable must be included in it's own value along with another value to be incremented by.
+
+```
+{
+	"name": "moonRotation",
+	"value": "#moonRotation + 1"
+}
+```
+
+Every tick, moonRotation will be incremented by 1. How often this variable is incremented by can be changed using `update_frequency`.
+
+```
+{
+	"name": "moonRotation",
+	"value": "#moonRotation + 1",
+	"update_frequency": 20
+}
+```
+
+Now this variable will only be updated every second.
