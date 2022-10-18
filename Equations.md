@@ -2,7 +2,11 @@ Some entries for various things accept Equation values. This will go over what c
 
 ***
 
-Equations are strings that will be parsed into numbers. Currently, equations support a variety of math functions:
+Equations are strings that will be parsed into numbers. 
+
+## Functions
+
+Currently, equations support a variety of math functions:
 - sqrt()
 - sin()
 - cos()
@@ -16,7 +20,7 @@ Equations are strings that will be parsed into numbers. Currently, equations sup
 - (a)m(b): Math.min(a, b)
 - (a)M(b): Math.max(a, b)
 
-### Variables
+## Variables
 
 Equations also have some variables that can be used:
 - #xPos: X position of the player
@@ -31,19 +35,82 @@ Equations also have some variables that can be used:
 - #random: Returns a random double from 0 to 1
 - #skyAngle: Angle of the sky (Max angle is 360°)
 
-Special variables:
+Some equations can also have unique variables for their own cases.
 
-- #isUsing(<item>): Checks if the player is holding right-click with an item. Returns 1 if true, and returns 0 if false.
-- #isHolding(<item>): Checks if the player is holding an item. Returns 1 if true, and returns 0 if false.
+## Special variables:
 
-#isUsing() and #isHolding() must have an item ID in the parenthesis. A namespace can be included (minecraft:), and items from other mods can be used.
+### #isUsing(item)
 
-Examples for #isUsing() and #isHolding(): 
+Checks if the player is holding right-click with an item. Returns 1 if true, and returns 0 if false.
 
+This variable must have an item ID in the parenthesis. A namespace can be included (minecraft:), and items from other mods can be used.
+
+Examples:
 - #isUsing(minecraft:spyglass)
 - #isUsing(stick)
 - #isUsing(botania:tiny_potato)
+
+***
+
+### #isHolding(item): 
+
+Checks if the player is holding an item. Returns 1 if true, and returns 0 if false.
+
+This variable must have an item ID in the parenthesis. A namespace can be included (minecraft:), and items from other mods can be used.
+
+Examples:
+
 - #isHolding(minecraft:air)
 - #isHolding(diamond_sword)
 
-Some equations can also have unique variables for their own cases.
+***
+
+### #isMiningWith(item): 
+
+Checks if the player is holding left-click with an item. Returns 1 if true, and returns 0 if false.
+
+This variable must have an item ID in the parenthesis. A namespace can be included (minecraft:), and items from other mods can be used.
+
+Examples:
+
+- #isMiningWith(diamond_pickaxe)
+- #isMiningWith(mekanism:atomic_disassembler)
+
+***
+
+### #distanceTo(x, y, z): 
+
+Returns the distance (in blocks) to a point of coordinates.
+
+This variable must have three numbers in the parenthesis.
+
+Examples:
+
+- #distanceTo(0, 0, 0)
+- #distanceTo(1000.0, 126, 15.5)
+
+***
+
+### #isInArea(x1, y1, z1, x2, y2, z2): 
+
+Returns if the player is inside of a cube area. Returns 1 if true, and returns 0 if false.
+
+This variable must have six numbers in the parenthesis.
+
+Examples:
+
+- #isInArea(-1, -1, -1, 1, 1, 1)
+- #isInArea(-500, -64, -500, 500, 319, 500)
+
+***
+
+### #distanceToArea(x1, y1, z1, x2, y2, z2): 
+
+Returns the distance (in blocks) a player is to a cube area.
+
+This variable must have six numbers in the parenthesis.
+
+Examples:
+
+- #distanceToArea(-500, -1, -500, 0, 1, 0)
+- #distanceToArea(-2.5, -2.5, -2.5, 2.5, 2.5, 2.5)
