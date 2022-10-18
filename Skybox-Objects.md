@@ -53,7 +53,7 @@ In order to make a skybox a complex skybox, it must have a `sides` entry.
 - `texture`, _File path_: The texture of the skybox (Optional).
 - 'texture_width', _Equation_: The width of the entire texture.
 - 'texture_height', _Equation_: The height of the entire texture.
-- 'sides', _JSON Object list_: The list of the faces of the skybox [More Details].
+- 'sides', _JSON Object list_: The list of the faces of the skybox [[More Details]](https://github.com/fishcute/Celestial/wiki/Skybox-Objects#skybox-face).
 
 ## Skybox Face
 The sides of a complex skybox. Can have a different texture to the main skybox, and is more customizable.
