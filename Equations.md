@@ -16,6 +16,8 @@ Equations are strings that will be parsed into numbers. Currently, equations sup
 - (a)m(b): Math.min(a, b)
 - (a)M(b): Math.max(a, b)
 
+### Variables
+
 Equations also have some variables that can be used:
 - #xPos: X position of the player
 - #yPos: Y position of the player
