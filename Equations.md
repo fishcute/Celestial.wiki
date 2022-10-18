@@ -19,6 +19,11 @@ Currently, equations support a variety of math functions:
 - (a)^(b)
 - (a)m(b): Math.min(a, b)
 - (a)M(b): Math.max(a, b)
+- (a)&(b): Returns 1 if a and b are equal to 1. Returns 0 if not.
+- (a)|(b): Returns 1 if a or b are equal to 1. Returns 0 if not.
+- (a)=(b): Returns 1 if a and b are equal to each other. Returns 0 if not.
+- (a)>(b): Returns 1 if a is greater than b. Returns 0 if not.
+- (a)<(b): Returns 1 if a is less than b. Returns 0 if not.
 
 ## Variables
 
@@ -34,6 +39,11 @@ Equations also have some variables that can be used:
 - #getDayTime: Gets the time of the day
 - #random: Returns a random double from 0 to 1
 - #skyAngle: Angle of the sky (Max angle is 360°)
+- #maxInteger: Returns the maximum integer possible
+- #yaw: Yaw of the player's head (-180° to 180°)
+- #pitch: Pitch of the player's head (-180° to 180°)
+- #isLeftClicking: Returns 1 if the player is holding left-click. Returns 0 if not.
+- #isRightClicking: Returns 1 if the player is holding right-click. Returns 0 if not.
 
 Some equations can also have unique variables for their own cases.
 
