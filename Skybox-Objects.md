@@ -55,6 +55,31 @@ In order to make a skybox a complex skybox, it must have a `sides` entry.
 - 'texture_height', _Equation_: The height of the entire texture.
 - 'sides', _JSON Object list_: The list of the faces of the skybox [[More Details]](https://github.com/fishcute/Celestial/wiki/Skybox-Objects#skybox-face).
 
+Example:
+```
+"skybox": {
+	"texture": "minecraft:textures/block/stone.png",
+	"texture_width": "16",
+	"texture_height": "16",
+	"sides": [
+		"0": {
+			"uv_x": "0",
+			"uv_y": "0"
+			"uv_width": "16",
+			"uv_height": "16"
+		},
+		"1": {
+		  	"texture": "minecraft:textures/block/bricks.png",
+			"uv_x": "0",
+			"uv_y": "0"
+			"uv_width": "8",
+			"uv_height": "8"
+		}
+	]
+}
+```
+This would render face "0" of the skybox as the stone texture, and face "1" as the brick texture.
+
 ## Skybox Face
 The sides of a complex skybox. Can have a different texture to the main skybox, and is more customizable.
 
@@ -64,6 +89,8 @@ A skybox face can either be for individual faces, or for every single face of th
 
 If the UV width or height are greater than the size of the texture, the texture will repeat. For example, if you had a 8x8 skybox texture and set the UV width and height to 32, the face will be rendered as a 4x4 grid of that texture.
 
+All faces of the skybox must have the same texture dimensions.
+
 ### Entries:
 - `texture`, _File path_: The texture of the skybox face. If this is not present, the texture value from the skybox entry will be used.
 - `uv_x`, _Equation_: The X starting point of the UV.
@@ -71,46 +98,48 @@ If the UV width or height are greater than the size of the texture, the texture 
 - `uv_width`, _Equation_: The width of the UV.
 - `uv_height`, _Equation_: The height of the UV.
 
+Skybox face ID numbers go from 0 to 5.
+
 Skybox faces are formatted like this:
 ```
-"1": [
+"0": {
 	...
-],
-"2": [
+},
+"1": {
 	...
-],
-"3": [
+},
+"2": {
 	...
-],
-"4": [
+},
+"3": {
 	...
-],
-"5": [
+},
+"4": {
 	...
-],
-"6": [
+},
+"5": {
 	...
-]
+}
 ```
 
 Skybox faces can also be formatted like this to apply to every face:
 ```
-"all": [
+"all": {
 	...
-]
+}
 ```
 
 If any UV x starting point, y starting point, width, or height is less than 0, the face will not be rendered.
 
 Example Skybox Face:
 ```
-"all": [
+"all": {
 	"texture": "minecraft:textures/item/egg.png",
 	"uv_x": "0",
 	"uv_y": "0",
 	"uv_width": "16",
 	"uv_height": "16"
-]
+}
 ```
 This would render the minecraft egg texture on all sides of a skybox.
 
