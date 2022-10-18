@@ -31,18 +31,19 @@ Celestial objects are things that are rendered in the sky. The vanilla sun and m
 
 ## Object types
 
-- `skybox`: Renders the object as a skybox.
-**Entries**:
+### `skybox`: 
+Renders the object as a skybox.
+### Entries:
 - `texture`, _String_: Texture of the skybox (Optional).
 
-
-- `color`: Renders the object with a solid color.
-**Entries**:
+### `color`: 
+Renders the object with a solid color.
+### Entries:
 - `solid_color`: _Color Entry_: Color of the skybox.
 
-
-- `texture`: Renders the object with a texture.
-**Entries**:
+### `texture`:
+Renders the object with a texture.
+### Entries:
 - `texture`, _String_: Texture of the object.
 
 ***
