@@ -51,5 +51,5 @@ An entry in the colors list.
 
 ### Entries:
 - `color`, _String/HEX Color_: The color that will override the base color.
-- `alpha`, _Equation_: The alpha/prominence of the color. If this value is equal to 1, it will completely override the base color and color entries before this entry. If this value is 0, it will not be present at all.
+- `alpha`, _Equation_: The alpha/prominence of the color. If this value is equal to 1, it will completely override the base color and any other color entries before this entry. If this value is 0, it will not be present at all.
 
