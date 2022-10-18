@@ -6,11 +6,13 @@ Color entries can be formatted in two ways:
 
 `(name): "#ffffff"`
 
+Or as a JSON Object:
+
 `(name): {}`
 
 The first method of formatting color entries allows you to set a simple color that won't be changed in any way. This method will usually be better for performance.
 
-The second method allows for changing colors and more complicated things.
+The second method is a complex color entry. Complex color entries allow for changing colors and more complicated things.
 
 ## Complex Color Entries
 
