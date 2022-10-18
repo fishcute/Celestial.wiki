@@ -2,7 +2,7 @@ Custom variables allow you to decrease the number of calculations made, and make
 
 ***
 
-Custom variables can be registered in `variables.json` (Page on this coming soon).
+Custom variables can be registered in [`variables.json`](https://github.com/fishcute/Celestial/wiki/JSON-Files#variablesjson).
 In this JSON file, you can register custom variables that you can use in equations.
 
 ### Entries:
