@@ -10,7 +10,7 @@ Skybox data is stored in the `skybox` entry in [celestial object entries](https:
 
 There are two types of skyboxes:
 
-- Simple skyboxes: All sides of the skybox use a single texture.
+- Simple skyboxes: All sides of the skybox use a single texture. [[More Info]](https://github.com/fishcute/Celestial/wiki/Skybox-Objects#simple-skyboxes)
 - Complex skyboxes: Sides can have different textures, UV mappings, or can be missing.
 
 ## Simple Skyboxes
