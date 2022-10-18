@@ -6,7 +6,7 @@ Custom variables can be registered in `variables.json` (Page on this coming soon
 In this JSON file, you can register custom variables that you can use in equations.
 
 ### Entries:
-- `variables`, _JSON Object list_: The list of variables to register
+- `variables`, _JSON Object list_: The list of [variables](https://github.com/fishcute/Celestial/wiki/Custom-Variables#variable) to register
 
 Example:
 ```
