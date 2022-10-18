@@ -47,6 +47,7 @@ Extra miscellaneous properties for objects
 # Populate
 
 Allows for multiple duplicate objects to be rendered in different places, scales, and rotations. If enabled, the `display` and `rotation` categories will be ignored.
+Populate objects cannot be a skybox.
 
 ### Entries:
 - `count`, _Integer_: Number of objects to create.
