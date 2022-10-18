@@ -14,11 +14,42 @@ The second method allows for changing colors and more complicated things.
 
 ## Complex Color Entries
 
-Complex color entries allow you to set a base color, and other colors with an alpha value that will be mixed with the base color.
+Complex color entries allow you to set a base color, and color overrides.
+
+***
 
 ### Entries:
 
 - `base_color`, _String/HEX Color_: The base color that other colors will be added onto.
-- `colors`, _JSON Object list_: The list of other colors that will be added onto the base color.
+- `colors`, _JSON Object list_: The list of color overrides.
 - `update_frequency`, _Integer_: How often the color will be updated (Higher values will make the color update less frequently, but performance will improve).
+
+Example:
+```
+"color": {
+	"update_frequency": 0,
+	"base_color": "#ffffff"
+	"colors": [{
+			"color": "ff0000",
+			"alpha": "1 - #dayLight"
+		},
+		{
+			"color": "0800ff",
+			"alpha": "#isHolding(stone)"
+		}
+	]
+}
+```
+
+This would render the sky as white in the morning, and slowly get more red. If the player is holding a block of stone, the sky will turn blue.
+
+## Color Override
+
+An entry in the colors list.
+
+***
+
+### Entries:
+- `color`, _String/HEX Color_: The color that will override the base color.
+- `alpha`, _Equation_: The alpha/prominence of the color. If this value is equal to 1, it will completely override the base color and color entries before this entry. If this value is 0, it will not be present at all.
 
