@@ -7,6 +7,7 @@ Registered celestial objects must be located in `assets\celestial\sky\(DIMENSION
 Celestial objects are things that are rendered in the sky. The vanilla sun and moon are examples of celestial objects.
 
 ### Entries:
+- `type`, _String_: The type of object the object is. [More details]
 - `texture`, _String_: The file path to the texture of the object.
 - `solid_color`, _String_: Renders the object as a solid color (the color inputted here). If `texture` has a value, this will be ignored.
 - `display`, _JSON Object_: Details for display. If `vertex` has a value, this will be ignored. [[More details]](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#display)
@@ -25,6 +26,22 @@ Celestial objects are things that are rendered in the sky. The vanilla sun and m
 - `pos_y`, _Equation_: Added position Y of the object.
 - `pos_z`, _Equation_: Added position Z of the object.
 - `distance`, _Equation_: Distance of the object to the camera.
+
+***
+
+## Object types
+
+- `skybox`: Renders the object as a skybox.
+### Entries:
+- `texture`, _String_: Texture of the skybox (Optional).
+
+- `color`: Renders the object with a solid color.
+### Entries:
+- `solid_color`: _Color Entry_: Color of the skybox.
+
+- `texture`: Renders the object with a texture.
+### Entries:
+- `texture`, _String_: Texture of the object.
 
 ***
 
