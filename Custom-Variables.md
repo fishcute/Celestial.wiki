@@ -72,3 +72,13 @@ Every tick, moonRotation will be incremented by 1. How often this variable is in
 ```
 
 Now this variable will only be updated every second.
+
+If we wanted to add this value to another value, say "#skyAngle", we would not change moonRotation. Instead, we would want to create a new variable like this:
+```
+{
+	"name": "moonRotationAngle",
+	"value": "#moonRotation + #skyAngle"
+}
+```
+
+If we were to add #skyAngle to the value of moonRotation, then the value of that variable would increment by the value of #skyAngle. With this variable above, it will not affect moonRotation, and both values will be added on to each other.
