@@ -44,6 +44,12 @@ This will go over what each entry type is.
 
 [Changing star details (1.0.1-)](https://github.com/fishcute/Celestial/wiki/%5BRemoved%5D-Star-Details)
 
+Why this was removed: In versions above 1.0.1, stars can be created using [celestial objects](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry).
+
+[Sky render types (1.2-)](https://github.com/fishcute/Celestial/wiki/%5BRemoved%5D-Sky-Render-Type)
+
+Why this was removed: In versions above 1.2, [skybox objects](https://github.com/fishcute/Celestial/wiki/Skybox-Objects) can now be created.
+
 ***
 
 Download the template resource pack [here](https://github.com/fishcute/Celestial/raw/forgefabric-1.2-1.19/TemplateResourcePack1.2.zip)
