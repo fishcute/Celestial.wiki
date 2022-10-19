@@ -22,7 +22,24 @@ This will go over how to create your own resource pack for Celestial.
 
 ***
 
-Outdated Wiki Pages:
+## Entry types:
+
+When looking at this wiki, you might see a list of entries. Entry types are the italicized text in the list entries.
+
+This will go over what each entry type is.
+
+- String: A character, or text.
+- Integer: A number without a decimal point.
+- Double: A number with a decimal point.
+- String list: A list of strings/text.
+- JSON Object: A json element. There will usually be an explanation available as to how the JSON object should be formatted.
+- JSON Object List: A list of JSON objects. There will usually be an explanation available as to how the list should be formatted.
+- Equation: Can be entered as a double or a string. If entered as a string, it will be solved as a math equation. [[More Details]](https://github.com/fishcute/Celestial/wiki/Equations)
+- Color Entry: Can be entered as a string, or a JSON object. If entered as a string, value must be a HEX color code. [[More Details]](https://github.com/fishcute/Celestial/wiki/Color-Entry)
+
+***
+
+## Outdated Wiki Pages:
 
 [Changing star details (1.0.1-)](https://github.com/fishcute/Celestial/wiki/%5BRemoved%5D-Star-Details)
 
