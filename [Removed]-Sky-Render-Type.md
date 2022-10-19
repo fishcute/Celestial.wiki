@@ -1,3 +1,9 @@
+# Note: As of the 1.3 update, this feature has been removed.
+
+[Skybox objects](https://github.com/fishcute/Celestial/wiki/Skybox-Objects) can be used to render skyboxes instead.
+
+***
+
 The sky render type can be set in [`sky.json`](https://github.com/fishcute/Celestial/wiki/JSON-Files#skyjson).
 
 ***
