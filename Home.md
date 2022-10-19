@@ -2,9 +2,7 @@
 
 A Minecraft mod for Fabric and Forge that allows you to customize the sky.
 
-# This wiki is currently in development!
-
-As of right now, some content from 1.3 has been added to this wiki, but some stuff has not been added yet!
+If you find anything missing or incorrect, please create an issue or message me on discord.
 
 ***
 
