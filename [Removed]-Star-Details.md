@@ -1,5 +1,9 @@
 # Note: As of the 1.2 update, this feature has been removed.
 
+[Populate celestial objects](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#populate) with a solid color can be used to render stars instead.
+
+***
+
 The environment details section in [`sky.json`](https://github.com/fishcute/Celestial/wiki/JSON-Files#skyjson) allows resource packs to change environmental details, such as fog, sky colors, and other various things.
 
 ***
