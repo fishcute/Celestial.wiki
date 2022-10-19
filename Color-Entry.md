@@ -30,7 +30,7 @@ Example:
 ```
 "color": {
 	"update_frequency": 0,
-	"base_color": "#ffffff"
+	"base_color": "#ffffff",
 	"colors": [{
 			"color": "ff0000",
 			"alpha": "1 - #dayLight"
