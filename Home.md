@@ -36,6 +36,7 @@ This will go over what each entry type is.
 - JSON Object List: A list of JSON objects. There will usually be an explanation available as to how the list should be formatted.
 - Equation: Can be entered as a double or a string. If entered as a string, it will be solved as a math equation. [[More Details]](https://github.com/fishcute/Celestial/wiki/Equations)
 - Color Entry: Can be entered as a string, or a JSON object. If entered as a string, value must be a HEX color code. [[More Details]](https://github.com/fishcute/Celestial/wiki/Color-Entry)
+- File Path: The path to a texture file. Should include a namespace at the start. (Example: minecraft:textures/block/stone.png) 
 
 ***
 
