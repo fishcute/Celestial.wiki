@@ -43,7 +43,7 @@ Example:
 }
 ```
 
-This color would be fully white in the morning, and slowly turn more red as the day goes on. If the player is holding a block of stone, the color will turn blue.
+This color would be fully white in the morning, and get more red as the night comes. If the player is holding a block of stone, the color will turn blue.
 
 ## Color Override
 
