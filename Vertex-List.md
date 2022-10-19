@@ -21,27 +21,33 @@ All values support [equation](https://github.com/fishcute/Celestial/wiki/Equatio
 
 Renders a square with a texture.
 
-`"vertex": [
+```
+"vertex": [
 	"10, 50, -10 : 0, 0",
 	"10, 50, 10 : 0, 1",
 	"-10, 50, 10 : 1, 1",
 	"-10, 50, -10 : 1, 0"
-]`
+]
+```
 
 Renders a right triangle with a texture.
 
-`"vertex": [
+```
+"vertex": [
 	"10, 10, -10 : 0, 0",
 	"10, 10, 10 : 0, 1",
 	"-10, 10, 10 : 1, 1",
 	"0, 0, 0 : 1, 0"
-]`
+]
+```
 
 Renders a square without a texture.
 
-`"vertex": [
+```
+"vertex": [
 	"10, 50, -10",
 	"10, 50, 10",
 	"-10, 50, 10",
 	"-10, 50, -10"
-]`
+]
+```
