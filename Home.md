@@ -18,6 +18,8 @@ This will go over how to create your own resource pack for Celestial.
 
 [Adding a celestial object](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry)
 
+[Adding custom variables](https://github.com/fishcute/Celestial/wiki/Custom-Variables)
+
 ***
 
 ## Entry types:
