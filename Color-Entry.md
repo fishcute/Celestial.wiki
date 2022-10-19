@@ -43,7 +43,7 @@ Example:
 }
 ```
 
-This would render the sky as white in the morning, and slowly turn more red as time goes on. If the player is holding a block of stone, the sky will turn blue.
+This would be fully white in the morning, and slowly turn more red as the day goes on. If the player is holding a block of stone, the color will turn blue.
 
 ## Color Override
 
