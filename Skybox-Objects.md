@@ -23,8 +23,8 @@ Simple skyboxes are very simple to create. Simple skyboxes allow for a low amoun
 ### Entries:
 - `texture`, _File path_: The texture of the skybox. If this entry does not exist, it will attempt to get the texture from the celestial object `texture` entry instead.
 - `uv_size`, _Equation_: The size of the UV of each side on the skybox.
-- 'texture_width', _Equation_: The width of the entire texture (Not the width of the side UV). Should be the UV size multiplied by 3.
-- 'texture_height', _Equation_: The height of the entire texture (Not the height of the side UV). Should be the UV size multiplied by 2.
+- `texture_width`, _Equation_: The width of the entire texture (Not the width of the side UV). Should be the UV size multiplied by 3.
+- `texture_height`, _Equation_: The height of the entire texture (Not the height of the side UV). Should be the UV size multiplied by 2.
 
 Each section of the texture corresponds to a side of the skybox.
 
@@ -53,9 +53,19 @@ In order to make a skybox a complex skybox, it must have a `sides` entry.
 
 ### Entries:
 - `texture`, _File path_: The texture of the skybox (Optional).
-- 'texture_width', _Equation_: The width of the entire texture.
-- 'texture_height', _Equation_: The height of the entire texture.
-- 'sides', _JSON Object list_: The list of the faces of the skybox [[More Details]](https://github.com/fishcute/Celestial/wiki/Skybox-Objects#skybox-face).
+- `texture_width`, _Equation_: The width of the entire texture.
+- `texture_height`, _Equation_: The height of the entire texture.
+- `sides`, _JSON Object list_: The list of the faces of the skybox [[More Details]](https://github.com/fishcute/Celestial/wiki/Skybox-Objects#skybox-face).
+
+The name of the JSON element must be the ID of the side the element corresponds to.
+
+Below shows which sides corresponds to which ID:
+- `0`: Bottom
+- `1`: North
+- `2`: South
+- `3`: Up
+- `4`: East
+- `5`: West
 
 Example:
 ```
