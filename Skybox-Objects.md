@@ -8,6 +8,8 @@ It is possible to make a skybox without using this method, but this method is pr
 
 Skybox data is stored in the `skybox` entry in [celestial object entries](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry).
 
+Skybox objects will use all default [celestial object](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry) properties except for rotation, position (These may change in a future update), vertex, and population. Skyboxes will also use the `solid_color` entry if it is present, and if there are no given textures.
+
 There are two types of skyboxes:
 
 - Simple skyboxes: All sides of the skybox use a single texture. [[More Info]](https://github.com/fishcute/Celestial/wiki/Skybox-Objects#simple-skyboxes)
