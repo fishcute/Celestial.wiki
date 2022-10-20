@@ -9,6 +9,7 @@ Celestial objects are things that are rendered in the sky. The vanilla sun and m
 ### Entries:
 - `type`, _String_: The type of object the object is. [[More details]](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#object-types)
 - `texture`, _File path_: The file path to the texture of the object. If this value is present, and the `type` entry is empty, the object's [type](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#object-types) will automatically get set to `texture`.
+- `skybox`, _JSON Object_: Data for skybox rendering. Will only get read if the object's [type](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#object-types) is `skybox`. [[More details]](https://github.com/fishcute/Celestial/wiki/Skybox-Objects)
 - `solid_color`, _String_: Renders the object as a solid color (the color inputted here). If this value is present, and the `type` and `texture` entries are empty, the object's [type](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#object-types) will automatically get set to `color`.
 - `display`, _JSON Object_: Details for display. If `vertex` has a value, this will be ignored. [[More details]](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#display)
 - `vertex`, _String list_: Details for custom vertex rendering. [[More details]](https://github.com/fishcute/Celestial/wiki/Vertex-List)
