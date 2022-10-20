@@ -126,7 +126,7 @@ Or...
 }
 ```
 ### File Path
-The path to a texture file. Should include a namespace at the start. (Example: `minecraft:textures/block/stone.png`) 
+The path to a texture file. Should include a namespace at the start.
 
 Example:
 ```
