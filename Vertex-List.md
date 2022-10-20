@@ -1,3 +1,5 @@
+# Note: The format of vertex lists will get changed in a future update.
+
 Vertex lists allow you to customize the shape and UV mappings of an object's vertex.
 
 ***
