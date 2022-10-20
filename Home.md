@@ -34,7 +34,7 @@ A character, or text.
 Example:
  
 ```
-"variable": "skybox"
+"type": "skybox"
 ```
 ### Integer
 A number without a decimal point.
