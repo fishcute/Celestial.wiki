@@ -90,7 +90,7 @@ Example:
 	]
 }
 ```
-This would render face "0" of the skybox as the stone texture, and face "1" as the brick texture.
+This would render the bottom side of the skybox as the stone texture, and the northern side as the brick texture.
 
 ## Skybox Face
 The sides of a complex skybox. Can have a different texture to the main skybox, and is more customizable.
