@@ -59,7 +59,7 @@ In order to make a skybox a complex skybox, it must have a `sides` entry.
 
 The name of the JSON element must be the ID of the side the element corresponds to.
 
-Below shows which sides corresponds to which ID:
+Below shows which ID corresponds to which side:
 - `0`: Bottom
 - `1`: North
 - `2`: South
