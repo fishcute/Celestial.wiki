@@ -115,7 +115,7 @@ Or...
 ```
 Or...
 ```
-"color": {
+"sky_color": {
 	"update_frequency": 0,
 	"base_color": "#ffffff",
 	"colors": [{
