@@ -28,15 +28,110 @@ When looking at this wiki, you might see a list of entries. Entry types are the 
 
 This will go over what each entry type is.
 
-- String: A character, or text.
-- Integer: A number without a decimal point.
-- Double: A number with a decimal point.
-- String list: A list of strings/text.
-- JSON Object: A json element. There will usually be an explanation available as to how the JSON object should be formatted.
-- JSON Object List: A list of JSON objects. There will usually be an explanation available as to how the list should be formatted.
-- Equation: Can be entered as a double or a string. If entered as a string, it will be solved as a math equation. [[More Details]](https://github.com/fishcute/Celestial/wiki/Equations)
-- Color Entry: Can be entered as a string, or a JSON object. If entered as a string, value must be a HEX color code. [[More Details]](https://github.com/fishcute/Celestial/wiki/Color-Entry)
-- File Path: The path to a texture file. Should include a namespace at the start. (Example: `minecraft:textures/block/stone.png`) 
+### String
+A character, or text.
+
+Example:
+ 
+```
+"variable": "skybox"
+```
+### Integer
+A number without a decimal point.
+
+Example: 
+
+```
+"update_frequency" : 20
+```
+### Double
+A number with a decimal point.
+
+Example: 
+
+```
+"min_scale": 10.5
+```
+### String list
+A list of strings/text. Holds multiple values.
+
+Example:
+```
+"dimensions": [
+	"overworld",
+	"the_end"
+]
+```
+### JSON Object
+A json element. There will usually be an explanation available as to how the JSON object should be formatted.
+
+Example:
+```
+"skybox": {
+	"texture": "celestial:sky/overworld/objects/skybox_texture.png",
+	"uv_size": "16",
+	"texture_width": "48",
+	"texture_height": "32"
+}
+```
+### JSON Object List
+A list of JSON objects. There will usually be an explanation available as to how the list should be formatted. Holds multiple values.
+
+Example:
+```
+"colors": [
+	{
+		"color": "ff0000",
+		"alpha": "1 - #dayLight"
+	},
+	{
+		"color": "0800ff",
+		"alpha": "#isHolding(stone)"
+	}
+]
+```
+### Equation
+Can be entered as a double or a string. If entered as a string, it will be solved as a math equation. [[More Details]](https://github.com/fishcute/Celestial/wiki/Equations)
+
+Examples:
+```
+"scale": "(#dayLight + 10) / 2"
+```
+Or...
+```
+"scale": 10.0
+```
+
+### Color Entry
+Can be entered as a string, or a JSON object. If entered as a string, value must be a HEX color code. [[More Details]](https://github.com/fishcute/Celestial/wiki/Color-Entry)
+
+Examples:
+```
+"sky_color": "#ffffff"
+```
+Or...
+```
+"sky_color": "00ffff"
+```
+Or...
+```
+"color": {
+	"update_frequency": 0,
+	"base_color": "#ffffff",
+	"colors": [{
+			"color": "0000ff",
+			"alpha": "#dayLight"
+		}
+	]
+}
+```
+### File Path
+The path to a texture file. Should include a namespace at the start. (Example: `minecraft:textures/block/stone.png`) 
+
+Example:
+```
+"texture": "minecraft:textures/block/diamond_block.png"
+```
 
 ***
 
