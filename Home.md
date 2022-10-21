@@ -16,7 +16,7 @@ This will go over how to create your own resource pack for Celestial.
 
 [Changing sky colors, fog, and cloud details](https://github.com/fishcute/Celestial/wiki/Environment-Details)
 
-[Adding a celestial object](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry)
+[Adding an object in the sky](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry)
 
 [Populating the sky with multiple objects](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#populate)
 
