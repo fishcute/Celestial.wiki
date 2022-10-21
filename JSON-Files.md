@@ -33,6 +33,6 @@ This is the file that will allow you to register skies for specific dimensions.
 `sky.json` will only function if the file is located at ``assets\celestial\sky\(DIMENSION_ID)``.
 
 ### Entries:
-- `sky_objects`, _String list_: The list of file names for all [celestial object](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry) to be rendered. File names should not include ".json".
+- `sky_objects`, _String list_: The list of file names for all [celestial object](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry) to be rendered. The order of entries will determine which objects are rendered when (First in list will be rendered first, making it render under every object, and the last in list will make it render last, making it render over everything). File names should not include ".json".
 - `skybox_texture`, _String_: The file path for the texture of the skybox, if using skybox sky rendering. [[More details]](https://github.com/fishcute/Celestial/wiki/Sky-Render-Type#skybox)
 - `environment`, _JSON Object_: Details for environment rendering. [[More details]](https://github.com/fishcute/Celestial/wiki/Environment-Details#fog-details)
