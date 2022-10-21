@@ -24,6 +24,8 @@ This will go over how to create your own resource pack for Celestial.
 
 [Adding custom variables](https://github.com/fishcute/Celestial/wiki/Custom-Variables)
 
+All files for Celestial must be located in `assets\celestial\sky` 
+
 ***
 
 ## Entry types:
