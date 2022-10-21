@@ -18,7 +18,7 @@ This will go over how to create your own resource pack for Celestial.
 
 [Adding a celestial object](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry)
 
-[Populating the sky with objects](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#populate)
+[Populating the sky with multiple objects](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#populate)
 
 [Creating a skybox](https://github.com/fishcute/Celestial/wiki/Skybox-Objects)
 
