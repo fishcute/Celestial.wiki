@@ -14,9 +14,13 @@ This will go over how to create your own resource pack for Celestial.
 
 [Creating the `sky.json` for a dimension](https://github.com/fishcute/Celestial/wiki/JSON-Files#skyjson)
 
-[Changing environment details](https://github.com/fishcute/Celestial/wiki/Environment-Details)
+[Changing sky colors, fog, and cloud details](https://github.com/fishcute/Celestial/wiki/Environment-Details)
 
 [Adding a celestial object](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry)
+
+[Populating the sky with objects](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#populate)
+
+[Creating a skybox](https://github.com/fishcute/Celestial/wiki/Skybox-Objects)
 
 [Adding custom variables](https://github.com/fishcute/Celestial/wiki/Custom-Variables)
 
