@@ -13,7 +13,7 @@ Celestial objects are things that are rendered in the sky. The vanilla sun and m
 - `solid_color`, _String_: Renders the object as a solid color (the color inputted here). If this value is present, and the `type` and `texture` entries are empty, the object's [type](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#object-types) will automatically get set to `color`.
 - `display`, _JSON Object_: Details for display. If `vertex` has a value, this will be ignored. [[More details]](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#display)
 - `vertex`, _String list_: Details for custom vertex rendering. [[More details]](https://github.com/fishcute/Celestial/wiki/Vertex-List)
-- `rotation`, _JSON Object_: Controls the rotation of the object. [[More details]](https://github.com/fishcute/Celestial/wiki/Rotation)
+- `rotation`, _JSON Object_: Controls the rotation of the object. [[More details]](https://github.com/fishcute/Celestial/wiki/Rotation-Entry)
 - `properties`, _JSON Object_: Object properties. [[More details]](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#properties)
 - `populate`, _JSON Object_: Controls the populate feature for the object. [[More details]](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#populate)
 
