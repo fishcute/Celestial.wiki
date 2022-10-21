@@ -82,3 +82,5 @@ If we wanted to add this value to another value, say "#skyAngle", we would not c
 ```
 
 If we were to add #skyAngle to the value of moonRotation, then the value of that variable would increment by the value of #skyAngle. With this variable above, it will not affect moonRotation, and both values will be added on to each other.
+
+When a resource pack reload occurs, the value of the variable will get reset to it's original value.
