@@ -48,7 +48,7 @@ Equations also have some variables that can be used:
 Some equations can also have unique variables for their own cases.
 
 ## Special variables:
-Unlike normal variables, special variables accept an argument that will determine the value of the variable.
+Unlike normal variables, special variables accept arguments that will determine the value of the variable.
 ***
 
 ### #isUsing(item)
