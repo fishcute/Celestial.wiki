@@ -1,5 +1,7 @@
 ![test](https://i.imgur.com/R67eF8R.png)
 
+## This wiki is currently updated for version 1.3
+
 A Minecraft mod for Fabric and Forge that allows you to customize the sky.
 
 If you find anything missing or incorrect, please create an issue or ping me on the discord.
