@@ -1,8 +1,6 @@
-# Note: The format of vertex lists will get changed in a future update.
-
 Vertex lists allow you to customize the shape and UV mappings of an object's vertex. 
 
-Vertex lists consist of vertex points.
+Vertex lists consist of [vertex points](https://github.com/fishcute/Celestial/wiki/Vertex-List#vertex-points).
 
 Example:
 ```
