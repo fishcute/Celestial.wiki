@@ -7,18 +7,20 @@ Equations are strings that will be parsed into numbers.
 ## Functions
 
 Currently, equations support a variety of math functions:
-- sqrt()
-- sin()
-- cos()
-- tan()
-- floor()
-- ceil()
-- round()
-- print(): Sends an actionbar message with whatever value is in the parenthesis, and returns the value too
-- printnv(): Sends an actionbar message with whatever value is in the parenthesis, but returns a value of 0
-- (a)^(b)
-- (a)m(b): Math.min(a, b)
-- (a)M(b): Math.max(a, b)
+- sqrt(): Returns the square root of a number.
+- sin(): Sine
+- cos(): Cosine
+- tan(): Tangent
+- floor(): Rounds down a number to the closest integer.
+- ceil(): Rounds up a number to the closest integer.
+- round(): Rounds a number to the closest integer.
+- abs(): Returns the absolute value of a number.
+- radians(): Returns an angle converted to radians.
+- print(): Sends an actionbar message with whatever value is in the parenthesis, and returns the value too.
+- printnv(): Sends an actionbar message with whatever value is in the parenthesis, but returns a value of 0.
+- (a)^(b): Returns (a) to the power of (b).
+- (a)m(b): Returns the smallest number.
+- (a)M(b): Returns the largest number.
 - (a)&(b): Returns 1 if a and b are equal to 1. Returns 0 if not.
 - (a)|(b): Returns 1 if a or b are equal to 1. Returns 0 if not.
 - (a)=(b): Returns 1 if a and b are equal to each other. Returns 0 if not.
@@ -31,19 +33,20 @@ Equations also have some variables that can be used:
 - #xPos: X position of the player
 - #yPos: Y position of the player
 - #zPos: Z position of the player
-- #tickDelta: Tick delta of the world
-- #dayLight: Day light
-- #rainGradient: How faded in precipitation is
+- #tickDelta: Gets the tick delta of the world.
+- #dayLight: Gets the day light of the world.
+- #rainGradient: How faded in precipitation is.
 - #isSubmerged: Checks if the player is submerged in water. Returns 1 if true, and 0 if false.
-- #getTotalTime: Gets the total time of the world
-- #getDayTime: Gets the time of the day
-- #random: Returns a random double from 0 to 1
-- #skyAngle: Angle of the sky (Max angle is 360°)
-- #maxInteger: Returns the maximum integer possible
-- #yaw: Yaw of the player's head (-180° to 180°)
-- #pitch: Pitch of the player's head (-180° to 180°)
+- #getTotalTime: Gets the total time of the world.
+- #getDayTime: Gets the time of the day.
+- #random: Returns a random double from 0 to 1.
+- #skyAngle: Angle of the sky (Max angle is 360°).
+- #maxInteger: Returns the maximum integer possible.
+- #yaw: Yaw of the player's head (-180° to 180°).
+- #pitch: Pitch of the player's head (-180° to 180°).
 - #isLeftClicking: Returns 1 if the player is holding left-click. Returns 0 if not.
 - #isRightClicking: Returns 1 if the player is holding right-click. Returns 0 if not.
+- #pi: Returns the value of pi.
 
 Some equations can also have unique variables for their own cases.
 
