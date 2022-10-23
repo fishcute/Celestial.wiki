@@ -1,3 +1,5 @@
+# Note: As of the 1.3.1 update, color objects with a custom vertex shape will not use the color from the `solid_color` entry. This is a bug, and will be patched soon. For now, you can use the color options in the [object's properties](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#properties)
+
 Vertex lists allow you to customize the shape and UV mappings of an object's vertex. 
 
 Vertex lists consist of [vertex points](https://github.com/fishcute/Celestial/wiki/Vertex-List#vertex-points).
