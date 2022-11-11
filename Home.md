@@ -1,6 +1,6 @@
 ![test](https://i.imgur.com/R67eF8R.png)
 
-## This wiki is currently updated for version 1.3.1
+## This wiki is currently updated for version 1.3.2
 
 A Minecraft mod for Fabric and Forge that allows you to customize the sky.
 
