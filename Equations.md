@@ -16,6 +16,9 @@ Currently, equations support a variety of math functions:
 - round(): Rounds a number to the closest integer.
 - abs(): Returns the absolute value of a number.
 - radians(): Returns an angle converted to radians.
+- arcsin(): Arcsine
+- arccos(): Arccosine
+- arctan(): Arctangent
 - print(): Sends an actionbar message with whatever value is in the parenthesis, and returns the value too.
 - printnv(): Sends an actionbar message with whatever value is in the parenthesis, but returns a value of 0.
 - (a)^(b): Returns (a) to the power of (b).
@@ -47,6 +50,7 @@ Equations also have some variables that can be used:
 - #isLeftClicking: Returns 1 if the player is holding left-click. Returns 0 if not.
 - #isRightClicking: Returns 1 if the player is holding right-click. Returns 0 if not.
 - #pi: Returns the value of pi.
+- #moonPhase: Returns the phase of the moon.
 
 Some equations can also have unique variables for their own cases.
 
