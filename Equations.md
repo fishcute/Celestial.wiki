@@ -62,7 +62,7 @@ Unlike normal variables, special variables accept arguments that will determine 
 
 Checks if the player is holding right-click with an item. Returns 1 if true, and returns 0 if false.
 
-This variable must have an item ID in the parenthesis. A namespace can be included (minecraft:), and items from other mods can be used.
+This variable must have an item ID in the parentheses. A namespace can be included (minecraft:), and items from other mods can be used.
 
 Examples:
 - #isUsing(minecraft:spyglass)
@@ -75,7 +75,7 @@ Examples:
 
 Checks if the player is holding an item. Returns 1 if true, and returns 0 if false.
 
-This variable must have an item ID in the parenthesis. A namespace can be included (minecraft:), and items from other mods can be used.
+This variable must have an item ID in the parentheses. A namespace can be included (minecraft:), and items from other mods can be used.
 
 Examples:
 
@@ -88,7 +88,7 @@ Examples:
 
 Checks if the player is holding left-click with an item. Returns 1 if true, and returns 0 if false.
 
-This variable must have an item ID in the parenthesis. A namespace can be included (minecraft:), and items from other mods can be used.
+This variable must have an item ID in the parentheses. A namespace can be included (minecraft:), and items from other mods can be used.
 
 Examples:
 
@@ -101,7 +101,7 @@ Examples:
 
 Returns the distance (in blocks) to a point of coordinates.
 
-This variable must have three numbers in the parenthesis.
+This variable must have three numbers in the parentheses.
 
 Examples:
 
@@ -114,7 +114,7 @@ Examples:
 
 Returns if the player is inside of a cube area. Returns 1 if true, and returns 0 if false.
 
-This variable must have six numbers in the parenthesis.
+This variable must have six numbers in the parentheses.
 
 Examples:
 
@@ -127,9 +127,58 @@ Examples:
 
 Returns the distance (in blocks) a player is to a cube area.
 
-This variable must have six numbers in the parenthesis.
+This variable must have six numbers in the parentheses.
 
 Examples:
 
 - #distanceToArea(-500, -1, -500, 0, 1, 0)
 - #distanceToArea(-2.5, -2.5, -2.5, 2.5, 2.5, 2.5)
+
+***
+
+### #isInBiome(biome):
+
+Returns 1 if the player is in the biome provided, and 0 if not.
+
+This variable must have a biome name in the parentheses. A namespace can be included, and biomes from other mods can be used.
+
+Examples:
+
+- #isInBiome(plains)
+- #isInBiome(twilightforest:thornlands)
+
+*** 
+### #distanceToBiome(biome, (Optional) searchRadius)
+
+Returns how near the player is to a biome (Returns a value from 0 to 1).
+
+This variable must have a biome name in the parentheses, but the second argument, searchRadius, is optional (Default is 6). A namespace for the biome argument can be included, and biomes from other mods can be used.
+
+searchRadius determines the radius of the check. If this number is set to 3, it will search in a diameter of 6 blocks.
+
+The search will also be done in a three dimensional area, which can makes this function quite memory intensive when searching large areas. For example, if the search radius is 16, it will search in a `32^3` area, or `32*32*32`, which is equal to 32768 blocks. As the search radius increases, this number will also increase.
+
+For search radiuses above 20 blocks, it is **strongly** recommended to use the #distanceToBiomeIgnoreY function.
+
+Examples:
+- #distanceToBiome(minecraft:desert)
+- #distanceToBiome(byg:frosted_taiga, 3)
+
+***
+### #distanceToBiomeIgnoreY(biome, (Optional) searchRadius, (Optional) yLevel)
+
+Returns how near the player is to a biome (Returns a value from 0 to 1), using a set Y level.
+
+This variable must have a biome name in the parentheses, but the second and third arguments, searchRadius and yLevel, are optional. By default, the searchRadius is 6, and yLevel is the player's Y level. A namespace for the biome argument can be included, and biomes from other mods can be used.
+
+searchRadius determines the radius of the check. If this number is set to 3, it will search in a diameter of 6 blocks.
+
+This variable only does a two dimensional search, but is significantly better for performance when having larger search areas. If the radius is set to 20, the amount of blocks searched will be equal to `40^2`, or `40*40`, which is equal to 1600.
+
+Can effectively search with a radius of 110.
+
+Examples:
+- #distanceToBiomeIgnoreY(river)
+- #distanceToBiomeIgnoreY(minecraft:ocean, 60)
+- #distanceToBiomeIgnoreY(minecraft:beach, 20, 80)
+
