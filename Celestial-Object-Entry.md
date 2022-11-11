@@ -109,6 +109,8 @@ Values from the original `rotation` category will be added onto these values.
 
 The object list is a JSON Object list. Contains [populate object entries](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#populate-object-entry-populate).
 
+Will be added on to existing populate objects created using the default populate object creation system.
+
 Example:
 
 ```
