@@ -45,6 +45,20 @@ Example:
 
 This color would be fully white in the morning, and get more red as the night comes. If the player is holding a block of stone, the color will turn blue.
 
+```
+"fog_color": {
+	"update_frequency": 0,
+	"base_color": "inherit",
+	"colors": [{
+			"color": "c4ac6a",
+			"alpha": "#distanceToBiome(desert)"
+		}
+	]
+}
+```
+
+If this were to be used as the fog color, it would use the default fog color and make the fog turn more sand-colored as the player goes closer to a desert.
+
 ## Color Override
 
 An entry in the colors list.
