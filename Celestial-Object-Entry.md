@@ -74,6 +74,7 @@ Populate objects cannot be a skybox.
 - `count`, _Integer_: Number of objects to create.
 - `rotation`, _JSON Object_: Rotation of objects in sky. Unlike normal rotation entries, this has different possible values. [[More details]](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#rotation-populate)
 - `display`, _JSON Object_: Controls what the objects will look like. [[More details]](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#display-populate)
+- `objects`, _JSON Object List_: Allows for the creation of populate objects with specified values. [More details]
 - `per_object_calculations`: Determines if the rotation, position, etc. are calculated for each populate object.\*
 
 _\* As of the 1.2 update, the rotation, position, and other things are calculated once, and applied to every single populate object. With `per_object_calculations`, the rotation, position, and other things are calculated for each populate object._
@@ -103,3 +104,56 @@ Values from the original `rotation` category will be added onto these values.
 - `max_pos_z`, _Float_: The maximum added position Z the object can have.
 - `min_distance`, _Float_: The minimum distance to the camera the object can have.
 - `max_distance`, _Float_: The maximum distance to the camera the object can have.
+
+## Objects (Populate)
+
+The object list is a JSON Object list. Contains populate object entries.
+
+Example:
+
+```
+{
+	"populate": {
+		"objects": [{
+				"degrees_x": 0,
+				"degrees_y": 0,
+				"degrees_z": 0,
+				"scale": 0
+			},
+			{
+				"degrees_x": 30,
+				"degrees_y": 0,
+				"degrees_z": 30,
+				"scale": 10
+			}
+		]
+	}
+}
+```
+
+## Populate object entry (Populate)
+
+An entry for a populate object with specific values. Will still have values from the original `rotation` value added on, and will ignore values in the [populate rotation entries](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#rotation-populate) and the [populate display entries](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#display-populate).
+
+### Entries:
+- `scale`, _Float_: The scale of the populate object
+- `pos_x`, _Float_: The X position of the populate object.
+- `pos_y`, _Float_: The Y position of the populate object.
+- `pos_z`, _Float_: The Z position of the populate object.
+- `degrees_x`, _Float_: The X rotation of the populate object.
+- `degrees_y`, _Float_: The Y rotation of the populate object.
+- `degrees_z`, _Float_: The Z rotation of the populate object.
+- `distance`, _Float_: The distance of the populate object.
+
+Example:
+```
+{
+  	"pos_x": 0,
+	"pos_y": 0,
+	"pos_z": 0,
+	"degrees_x": 45,
+	"degrees_y": 0,
+	"degrees_z": 0,
+	"scale": 0
+}
+```
