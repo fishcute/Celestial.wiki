@@ -157,7 +157,7 @@ Why this was removed: In versions above 1.2, [skybox objects](https://github.com
 
 Download the template resource pack [here](https://github.com/fishcute/Celestial/raw/forgefabric-1.2-1.19/TemplateResourcePack1.2.zip)
 
-The template resource pack includes all vanilla features, and allows for them to be customized or removed.
+The template resource pack includes all vanilla features (Nothing should appear different), and allows for them to be customized or removed.
 
 Confused, or don't know what to do? [Check out the demo packs](https://www.curseforge.com/minecraft/texture-packs/celestial-demo-packs)
 
