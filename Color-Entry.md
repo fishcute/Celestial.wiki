@@ -1,3 +1,5 @@
+## Note: The `inherit` feature for base colors does not function correctly as of right now. It will be fixed soon.
+
 Color entries allow for more customization for colors of objects.
 
 ***
