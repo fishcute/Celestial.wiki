@@ -9,6 +9,7 @@ The environment details section in [`sky.json`](https://github.com/fishcute/Cele
 - `twilight_alpha`, _Equation_: The alpha value of sunrises/sunsets.
 - `clouds`, _JSON Object_: Details for cloud rendering. [[More details]](https://github.com/fishcute/Celestial/wiki/Environment-Details#cloud-details)
 - `fog`, _JSON Object_: Details for fog rendering. [[More details]](https://github.com/fishcute/Celestial/wiki/Environment-Details#fog-details)
+- `void_culling_level`, _Equation_: At what level the void culling effect should show up.
 
 ***
 
@@ -26,7 +27,3 @@ The environment details section in [`sky.json`](https://github.com/fishcute/Cele
 - `has_thick_fog`, _Boolean_: Use nether fog.
 - `fog_start`, _Equation_: The start distance of fog. Will not have an affect if `has_thick_fog` is enabled.
 - `fog_end`, _Equation_: The end distance of fog. Will not have an affect if `has_thick_fog` is enabled.
-
-Variables for `fog_start` and `fog_end`:
-- #viewDistance: Render distance
-- #minViewDistance: Math.min(viewDistance, 192.0). [May be removed in a future update]
