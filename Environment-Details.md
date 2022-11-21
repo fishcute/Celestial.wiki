@@ -16,7 +16,7 @@ The environment details section in [`sky.json`](https://github.com/fishcute/Cele
 ## Cloud Details
 
 ### Entries:
-- `height`, _Integer_: The y-level of clouds.
+- `height`, _Equation_: The y-level of clouds.
 - `color`, _Color Entry_: The hex color of clouds.
 
 ***
