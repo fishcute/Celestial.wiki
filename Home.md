@@ -44,6 +44,14 @@ Example:
 ```
 "type": "skybox"
 ```
+### Boolean
+A true or false value.
+
+Example:
+ 
+```
+"has_moon_phases": true
+```
 ### Integer
 A number without a decimal point.
 
