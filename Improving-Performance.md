@@ -1,3 +1,8 @@
+# This page is still being developed!
+If you would like to suggest anything for here, feel free to create a suggestion in the issue tracker or message me on discord.
+
+***
+
 It is important to keep performance in mind when creating a resource pack. While Celestial will try to be relatively optimized, there are some things that can cause performance issues if used incorrectly or poorly.
 ***
 ## Improving Performance with Custom Variables
@@ -67,4 +72,4 @@ It is recommended to not use `per_object_calculations` when having a high count 
 
 ***
 
-Keep in mind these are only suggestions for improving performance. They do not need to be followed but are strongly recommended. If you would like to suggest anything for here, feel free to create a suggestion in the issue tracker or message me on discord.
+Keep in mind these are only suggestions for improving performance. They do not need to be followed but are strongly recommended.
