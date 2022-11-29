@@ -158,7 +158,7 @@ searchRadius determines the radius of the check. If this number is set to 3, it 
 
 The search will also be done in a three dimensional area, which can makes this function quite memory intensive when searching large areas. For example, if the search radius is 16, it will search in a `32^3` area, or `32*32*32`, which is equal to 32768 blocks. As the search radius increases, this number will also increase.
 
-For search radiuses above 15 blocks, it is **strongly** recommended to use the [#distanceToBiomeIgnoreY](https://github.com/fishcute/Celestial/wiki/Equations#distancetobiomeignoreybiome-optional-searchradius-optional-ylevel) function.
+For search radiuses above 15 blocks, it is **strongly** recommended to use the [#distanceToBiomeIgnoreY](https://github.com/fishcute/Celestial/wiki/Equations#distancetobiomeignoreybiome-optional-searchradius-optional-ylevel) variable.
 
 Examples:
 - #distanceToBiome(minecraft:desert)
