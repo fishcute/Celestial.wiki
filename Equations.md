@@ -8,17 +8,17 @@ Equations are strings that will be parsed into numbers.
 
 Currently, equations support a variety of math functions:
 - sqrt(): Returns the square root of a number.
-- sin(): Sine
-- cos(): Cosine
-- tan(): Tangent
+- sin(): Sine (Value is converted to radians)
+- cos(): Cosine (Value is converted to radians)
+- tan(): Tangent (Value is converted to radians)
 - floor(): Rounds down a number to the closest integer.
 - ceil(): Rounds up a number to the closest integer.
 - round(): Rounds a number to the closest integer.
 - abs(): Returns the absolute value of a number.
 - radians(): Returns an angle converted to radians.
-- arcsin(): Arcsine
-- arccos(): Arccosine
-- arctan(): Arctangent
+- arcsin(): Arcsine (Value is converted to radians)
+- arccos(): Arccosine (Value is converted to radians)
+- arctan(): Arctangent (Value is converted to radians)
 - print(): Sends an actionbar message with whatever value is in the parenthesis, and returns the value too.
 - printnv(): Sends an actionbar message with whatever value is in the parenthesis, but returns a value of 0.
 - (a)^(b): Returns (a) to the power of (b).
