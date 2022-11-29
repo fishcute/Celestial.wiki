@@ -28,7 +28,7 @@ Vertex points are entries in a vertex list, and are formatted as JSON objects.
 - `uv_x`, _Equation_: The X position of the UV (Optional).
 - `uv_z`, _Equation_: The Z position of the UV (Optional).
 
-If an object's type is `color`, the `uv_x` and `uv_z` values do not need to be present.
+If an object's [type](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#object-types) is `color`, the `uv_x` and `uv_z` values do not need to be present.
 
 ***
 
