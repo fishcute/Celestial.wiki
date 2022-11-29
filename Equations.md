@@ -175,7 +175,7 @@ searchRadius determines the radius of the check. If this number is set to 3, it 
 
 This variable only does a two dimensional search, but is significantly better for performance when having larger search areas. If the radius is set to 20, the amount of blocks searched will be equal to `40^2`, or `40*40`, which is equal to 1600.
 
-Can effectively search with a radius of 110.
+Can effectively search with radiuses up to 110.
 
 Examples:
 - #distanceToBiomeIgnoreY(river)
