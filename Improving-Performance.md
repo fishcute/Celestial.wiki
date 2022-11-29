@@ -41,7 +41,7 @@ This will improve performance drastically, as #distanceToBiome can be very perfo
 
 ## Improving Equation Performance
 
-While equations aren't particularly performance intensive, there are ways that they can be optimized. One way they can be optimized is by decreasing the amount of math that needs to be done. Along with this, equations that are s (such as `10`, or `#skyAngle`) are better for performance. 
+While equations aren't particularly performance intensive, there are ways that they can be optimized. One way they can be optimized is by decreasing the amount of math that needs to be done. Along with this, equations that have single values (such as `10`, or `#skyAngle`) can be better for performance. 
 
 For example, instead of doing something like this:
 
