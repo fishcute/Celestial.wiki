@@ -25,5 +25,7 @@ The environment details section in [`sky.json`](https://github.com/fishcute/Cele
 
 ### Entries:
 - `has_thick_fog`, _Boolean_: Use nether fog.
-- `fog_start`, _Equation_: The start distance of fog. Will not have an affect if `has_thick_fog` is enabled.
-- `fog_end`, _Equation_: The end distance of fog. Will not have an affect if `has_thick_fog` is enabled.
+- `fog_start`, _Equation_: The start distance of fog. Will not have an effect if `has_thick_fog` is enabled.
+- `fog_end`, _Equation_: The end distance of fog. Will not have an effect if `has_thick_fog` is enabled.
+
+(Will be changed soon) To use default fog, set `fog_start` and `fog_end` to `-1`
