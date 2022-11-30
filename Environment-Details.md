@@ -9,7 +9,7 @@ The environment details section in [`sky.json`](https://github.com/fishcute/Cele
 - `twilight_alpha`, _Equation_: The alpha value of sunrises/sunsets.
 - `clouds`, _JSON Object_: Details for cloud rendering. [[More details]](https://github.com/fishcute/Celestial/wiki/Environment-Details#cloud-details)
 - `fog`, _JSON Object_: Details for fog rendering. [[More details]](https://github.com/fishcute/Celestial/wiki/Environment-Details#fog-details)
-- `void_culling_level`, _Equation_: At what level the void culling effect should show up at.
+- `void_culling_level`, _Equation_: How high or low the void culling effect should appear.
 
 ***
 
