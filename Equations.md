@@ -46,6 +46,7 @@ Equations also have some variables that can be used:
 - #zPos: Z position of the player
 - #tickDelta: Gets the tick delta of the world.
 - #dayLight: Gets the day light of the world.
+- #starAlpha: Gets the brightness of stars.
 - #rainGradient: How faded in precipitation is.
 - #isSubmerged: Checks if the player is submerged in water. Returns 1 if true, and 0 if false.
 - #getTotalTime: Gets the total time of the world.
