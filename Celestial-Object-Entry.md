@@ -2,7 +2,13 @@ Celestial Objects can be registered in [`sky.json`](https://github.com/fishcute/
 
 ***
 
-Registered celestial objects must be located in `assets\celestial\sky\(DIMENSION_ID)\objects`, otherwise they will not be loaded.
+Registered celestial objects must be located in `assets/celestial/sky/(Dimension ID)/objects`, otherwise they will not be loaded. Celestial objects can also be located in folders within the `objects` folder.
+
+Examples:
+
+`assets/celestial/sky/overworld/objects/moon.json`
+
+`assets/celestial/sky/the_end/objects/folder/end_sun.json`
 
 Celestial objects are things that are rendered in the sky. The vanilla sun and moon are examples of celestial objects.
 
