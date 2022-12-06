@@ -14,6 +14,8 @@ Some examples of equations:
 
 `"pos_x": 5`
 
+Equations must be written as strings to use functions, variables, and mathematical expressions
+
 ## Functions
 
 Currently, equations support a variety of math functions:
