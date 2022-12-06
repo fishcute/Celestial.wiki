@@ -14,6 +14,8 @@ Examples:
 
 Objects cannot have the same name (even if they are in different folders), otherwise they will be overridden.
 
+***
+
 Celestial objects are things that are rendered in the sky. The vanilla sun and moon are examples of celestial objects.
 
 ### Entries:
