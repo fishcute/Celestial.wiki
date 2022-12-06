@@ -2,7 +2,7 @@ Some entries for various things accept Equation values. This will go over what c
 
 ***
 
-Equations are strings that will be parsed into numbers.
+Equations are strings that will be parsed into numbers. Equations can also be parsed as doubles.
 
 Some examples of equations:
 
@@ -11,6 +11,8 @@ Some examples of equations:
 `"alpha": "#isUsing(minecraft:spyglass) | #isUsing(minecraft:glass)"` 
 
 `"distance": "print(10 * #dayLight)"`
+
+`"pos_x": 5`
 
 ## Functions
 
