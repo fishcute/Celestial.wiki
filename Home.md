@@ -10,7 +10,7 @@ If you find anything missing or incorrect, please create an issue or ping me on 
 
 Celestial uses resource packs to customize the sky.
 
-Celestial can be reloaded using F3-T, or by using the reload keybind, which is by default F10.
+Celestial can be reloaded using F3-T, or by using the reload keybind, which is by default F10 (This will not reload textures. In order to apply changes to textures, use F3-T).
 
 ***
 
