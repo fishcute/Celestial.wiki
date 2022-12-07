@@ -75,6 +75,17 @@ Extra miscellaneous properties for objects
 - `alpha`, _Equation_: Alpha of object.
 - `ignore_fog`, _Boolean_: Determines if the object should render with fog applied.
 
+If an object is a [populate object](https://github.com/fishcute/Celestial/wiki/Celestial-Object-Entry#populate), and has `per_object_calculations` enabled, the following variables may be used in equations:
+- #populateDegreesX: The rotation X added onto the populate object's rotation X.
+- #populateDegreesY: The rotation Y added onto the populate object's rotation Y.
+- #populateDegreesZ: The rotation Z added onto the populate object's rotation Z.
+- #populatePosX: The pos X added onto the populate object's pos X.
+- #populatePosY: The pos Y added onto the populate object's pos Y.
+- #populatePosZ: The pos Z added onto the populate object's pos Z.
+- #populateDistance: The distance added onto the populate object's distance.
+- #populateScale: The scale added onto the populate object's scale.
+- #populateId: The populate object number (Will be from 0 to the `count` of populate objects).
+
 ***
 
 # Populate
