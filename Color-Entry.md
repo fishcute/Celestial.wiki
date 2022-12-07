@@ -25,6 +25,9 @@ Complex color entries allow you to set a base color, and color overrides.
 - `base_color`, _String/HEX Color_: The base color that other colors will be added onto. Can be set to `inherit` to inherit the original color (ex. If this color entry is used for the sky color, it will inherit the default sky color).
 - `colors`, _JSON Object list_: The list of [color overrides](https://github.com/fishcute/Celestial/wiki/Color-Entry#color-override).
 - `update_frequency`, _Integer_: How often the color will be updated (Higher values will make the color update less frequently, but will improve performance).
+- `red`, _Equation_: How much red will be present in the color.
+- `green`, _Equation_: How much green will be present in the color.
+- `blue`, _Equation_: How much blue will be present in the color.
 
 Example:
 ```
