@@ -14,6 +14,8 @@ The first method of formatting color entries allows you to set a simple color th
 
 The second method is a complex color entry. Complex color entries allow for changing colors and more complicated things.
 
+Color entries can also have their value set to either `#skyColor` or `#fogColor`. If the value is set to one of these, it will take either the sky color or fog color depending on which one was used.
+
 ## Complex Color Entries
 
 Complex color entries allow you to set a base color, and color overrides.
@@ -28,6 +30,7 @@ Complex color entries allow you to set a base color, and color overrides.
 - `red`, _Equation_: How much red will be present in the color.
 - `green`, _Equation_: How much green will be present in the color.
 - `blue`, _Equation_: How much blue will be present in the color.
+- `ignore_sky_effects`, _Boolean_: Whether or not the color should change depending on various environmental factors (night, rain, wither effect). This entry will only work for `fog_color`, `sky_color`, and the `color` entry in the cloud environmental details section.
 
 Example:
 ```
