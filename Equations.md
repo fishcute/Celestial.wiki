@@ -44,26 +44,37 @@ Currently, equations support a variety of math functions:
 
 ## Variables
 
-Equations also have some variables that can be used:
+Equations also have some variables that can be used.
+
+### Player Variables
 - #xPos: X position of the player
 - #yPos: Y position of the player
 - #zPos: Z position of the player
-- #tickDelta: Gets the tick delta of the world.
-- #dayLight: Gets the day light of the world.
-- #starAlpha: Gets the brightness of stars.
-- #rainGradient: How faded in precipitation is.
-- #isSubmerged: Checks if the player is submerged in water. Returns 1 if true, and 0 if false.
-- #getTotalTime: Gets the total time of the world.
-- #getDayTime: Gets the time of the day.
-- #random: Returns a random double from 0 to 1.
-- #skyAngle: Angle of the sky (Max angle is 360°).
-- #maxInteger: Returns the maximum integer possible.
 - #yaw: Yaw of the player's head (-180° to 180°).
 - #pitch: Pitch of the player's head (-180° to 180°).
 - #isLeftClicking: Returns 1 if the player is holding left-click. Returns 0 if not.
 - #isRightClicking: Returns 1 if the player is holding right-click. Returns 0 if not.
-- #pi: Returns the value of pi.
+- #isSubmerged: Checks if the player is submerged in water. Returns 1 if true, and 0 if false.
+
+### World Variables
+- #dayLight: Gets the daylight of the world.
+- #starAlpha: Gets the brightness of stars.
+- #rainGradient: How faded in precipitation is.
+- #getTotalTime: Gets the total time of the world.
+- #getDayTime: Gets the time of the day.
 - #moonPhase: Returns the phase of the moon.
+- #skyDarken: Returns the sky darken modifier.
+- #lightningFlashTime: Returns the duration of the lightning flash effect.
+- #thunderGradient: How faded in thunder is.
+- #twilightAlpha: Returns how faded in the twilight effect is.
+- #skyAngle: Angle of the sky (Max angle is 360°).
+
+### Math Variables
+- #maxInteger: Returns the maximum integer possible.
+- #pi: Returns the value of pi.
+- #random: Returns a random double from 0 to 1.
+
+### Real World Variables
 - #localDayOfYear: Returns the local day of the year (Out of 365 days).
 - #localDayOfMonth: Returns the local day of the month (Out of 28 to 31 days).
 - #localDayOfWeek: Returns the local day of the week (Out of 7 days).
@@ -74,12 +85,9 @@ Equations also have some variables that can be used:
 - #localSecondOfDay: Returns the local second of the day (Out of 86400).
 - #localMinuteOfDay: Returns the local minute of the day (Out of 1440).
 - #localHour: Returns the local hour of the day (Out of 24).
-- #skyDarken: Returns the sky darken modifier.
-- #lightningFlashTime: Returns the duration of the lightning flash effect.
-- #thunderGradient: How faded in thunder is.
-- #skyLightLevel: Returns the sky light level at the player's location (Out of 15).
-- #blockLightLevel: Returns the block light level at the player's location (Out of 15).
-- #twilightAlpha: Returns how faded in the twilight effect is.
+
+### Other Variables
+- #tickDelta: Gets the tick delta.
 
 
 Some equations can also have unique variables for their own cases.
