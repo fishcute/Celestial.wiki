@@ -64,6 +64,23 @@ Equations also have some variables that can be used:
 - #isRightClicking: Returns 1 if the player is holding right-click. Returns 0 if not.
 - #pi: Returns the value of pi.
 - #moonPhase: Returns the phase of the moon.
+- #localDayOfYear: Returns the local day of the year (Out of 365 days).
+- #localDayOfMonth: Returns the local day of the month (Out of 28 to 31 days).
+- #localDayOfWeek: Returns the local day of the week (Out of 7 days).
+- #localMonth: Returns the local month of the year (Out of 12 months).
+- #localYear: Returns the local year.
+- #localSecondOfHour: Returns the local second of the hour (Out of 3600).
+- #localMinuteOfHour: Returns the local minute of the hour (Out of 60).
+- #localSecondOfDay: Returns the local second of the day (Out of 86400).
+- #localMinuteOfDay: Returns the local minute of the day (Out of 1440).
+- #localHour: Returns the local hour of the day (Out of 24).
+- #skyDarken: Returns the sky darken modifier.
+- #lightningFlashTime: Returns the duration of the lightning flash effect.
+- #thunderGradient: How faded in thunder is.
+- #skyLightLevel: Returns the sky light level at the player's location (Out of 15).
+- #blockLightLevel: Returns the block light level at the player's location (Out of 15).
+- #twilightAlpha: Returns how faded in the twilight effect is.
+
 
 Some equations can also have unique variables for their own cases.
 
