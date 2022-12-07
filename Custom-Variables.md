@@ -17,8 +17,7 @@ Example:
 	},
 	{
 		"name": "isUsingRangedWeapon",
-		"value": "(#isUsing(bow) | #isUsing(crossbow)) | #isUsing(trident)",
-		"update_frequency": 1
+		"value": "(#isUsing(bow) | #isUsing(crossbow)) | #isUsing(trident)"
 	},
 	{
 		"name": "incrementValue",
