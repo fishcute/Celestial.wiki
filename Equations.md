@@ -55,6 +55,12 @@ Equations also have some variables that can be used.
 - #isLeftClicking: Returns 1 if the player is holding left-click. Returns 0 if not.
 - #isRightClicking: Returns 1 if the player is holding right-click. Returns 0 if not.
 - #isSubmerged: Checks if the player is submerged in water. Returns 1 if true, and 0 if false.
+- [#isUsing(...)](https://github.com/fishcute/Celestial/wiki/Equations#isusingitem): Checks if the player is right-clicking with an item (Does not work with offhand yet). Returns 1 if true, and 0 if false.
+- [#isHolding(...)](https://github.com/fishcute/Celestial/wiki/Equations#isholdingitem): Checks if the player is holding an item (Does not work with offhand yet). Returns 1 if true, and 0 if false.
+- [#isMiningWith(...)](https://github.com/fishcute/Celestial/wiki/Equations#isminingwithitem): Checks if the player is left-clicking with an item (Does not work with offhand yet). Returns 1 if true, and 0 if false.
+- [#distanceTo(...)](https://github.com/fishcute/Celestial/wiki/Equations#distancetox-y-z): Returns the distance from the player to a coordinate.
+- [#isInArea(...)](https://github.com/fishcute/Celestial/wiki/Equations#isinareax1-y1-z1-x2-y2-z2): Returns 1 if the player is within an area defined by two coordinate points. Returns 0 if not.
+- [#distanceToArea(...)](https://github.com/fishcute/Celestial/wiki/Equations#distancetoareax1-y1-z1-x2-y2-z2). Returns the distance from the player to the edge of an area.
 
 ### World Variables
 - #dayLight: Gets the daylight of the world.
@@ -68,6 +74,9 @@ Equations also have some variables that can be used.
 - #thunderGradient: How faded in thunder is.
 - #twilightAlpha: Returns how faded in the twilight effect is.
 - #skyAngle: Angle of the sky (Max angle is 360°).
+- [#isInBiome(...)](https://github.com/fishcute/Celestial/wiki/Equations#isinbiomebiome): Returns 1 if the biome at the player's location is equal to the biome provided. Returns 0 if not.
+- [#distanceToBiome(...)](https://github.com/fishcute/Celestial/wiki/Equations#distancetobiomebiome-optional-searchradius) Returns the distance to the nearest provided biome (Within render distance). Does a three-dimensional search.
+- [#distanceToBiomeIgnoreY(...)](https://github.com/fishcute/Celestial/wiki/Equations#distancetobiomeignoreybiome-optional-searchradius-optional-ylevel) Returns the distance to the nearest provided biome (Within render distance). Does a two-dimensional search (Better for performance).
 
 ### Math Variables
 - #maxInteger: Returns the maximum integer possible.
