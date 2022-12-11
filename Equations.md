@@ -50,8 +50,8 @@ Equations also have some variables that can be used.
 - #xPos: X position of the player
 - #yPos: Y position of the player
 - #zPos: Z position of the player
-- #yaw: Yaw of the player's head (-180° to 180°).
-- #pitch: Pitch of the player's head (-180° to 180°).
+- #yaw: Yaw of the player's head (-180° to 180°). (This variable will be renamed to `#headYaw` in the next update)
+- #pitch: Pitch of the player's head (-180° to 180°). (This variable will be renamed to `#headPitch` in the next update)
 - #isLeftClicking: Returns 1 if the player is holding left-click. Returns 0 if not.
 - #isRightClicking: Returns 1 if the player is holding right-click. Returns 0 if not.
 - #isSubmerged: Checks if the player is submerged in water. Returns 1 if true, and 0 if false.
@@ -66,7 +66,7 @@ Equations also have some variables that can be used.
 - #dayLight: Gets the daylight of the world.
 - #starAlpha: Gets the brightness of stars.
 - #rainGradient: How faded in precipitation is.
-- #getTotalTime: Gets the total time of the world.
+- #getTotalTime: Gets the total time of the world. (This variable will be renamed to `#getGameTime` in the next update)
 - #getDayTime: Gets the time of the day.
 - #moonPhase: Returns the phase of the moon.
 - #skyDarken: Returns the sky darken modifier.
