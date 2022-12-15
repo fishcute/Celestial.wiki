@@ -51,7 +51,7 @@ Equations also have some variables that can be used.
 - #yPos: Y position of the player
 - #zPos: Z position of the player
 - #yaw: Yaw of the player's head (-180° to 180°). (This variable will be renamed to `#headYaw` in the next update)
-- #pitch: Pitch of the player's head (-180° to 180°). **Note: In this update, this variable doesn't work correctly.** (This variable will be renamed to `#headPitch` in the next update)
+- #pitch: Pitch of the player's head (-180° to 180°). **Note: In this update, this variable can't be used due to a bug.** (This variable will be renamed to `#headPitch` in the next update)
 - #isLeftClicking: Returns 1 if the player is holding left-click. Returns 0 if not.
 - #isRightClicking: Returns 1 if the player is holding right-click. Returns 0 if not.
 - #isSubmerged: Checks if the player is submerged in water. Returns 1 if true, and 0 if false.
