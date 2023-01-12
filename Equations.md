@@ -34,8 +34,8 @@ Currently, equations support a variety of math functions:
 - print(): Sends an actionbar message with whatever value is in the parenthesis, and returns the value too.
 - printnv(): Sends an actionbar message with whatever value is in the parenthesis, but returns a value of 0.
 - (a)^(b): Returns (a) to the power of (b).
-- (a)m(b): Returns the smallest number.
-- (a)M(b): Returns the largest number.
+- (a)m(b): Returns the smallest number. (Will be deprecated soon)
+- (a)M(b): Returns the largest number. (Will be deprecated soon)
 - (a)&(b): Returns 1 if a and b are equal to 1. Returns 0 if not.
 - (a)|(b): Returns 1 if a or b are equal to 1. Returns 0 if not.
 - (a)=(b): Returns 1 if a and b are equal to each other. Returns 0 if not.
