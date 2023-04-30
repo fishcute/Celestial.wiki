@@ -50,8 +50,8 @@ Equations also have some variables that can be used.
 - #xPos: X position of the player
 - #yPos: Y position of the player
 - #zPos: Z position of the player
-- #yaw: Yaw of the player's head (-180° to 180°). (This variable will be renamed to `#headYaw` in the next update)
-- #pitch: Pitch of the player's head (-180° to 180°). **Note: In this update, this variable can't be used due to a bug.** (This variable will be renamed to `#headPitch` in the next update)
+- #headYaw: Yaw of the player's head (-180° to 180°).
+- #headPitch: Pitch of the player's head (-180° to 180°).
 - #isLeftClicking: Returns 1 if the player is holding left-click. Returns 0 if not.
 - #isRightClicking: Returns 1 if the player is holding right-click. Returns 0 if not.
 - #isSubmerged: Checks if the player is submerged in water. Returns 1 if true, and 0 if false.
@@ -66,7 +66,8 @@ Equations also have some variables that can be used.
 - #dayLight: Gets the daylight of the world.
 - #starAlpha: Gets the brightness of stars.
 - #rainGradient: How faded in precipitation is.
-- #getTotalTime: Gets the total time of the world. (This variable will be renamed to `#getGameTime` in the next update)
+- #getGameTime: Gets the total time of the game instance.
+- #getWorldTime: Gets the total time of the world.
 - #getDayTime: Gets the time of the day.
 - #moonPhase: Returns the phase of the moon.
 - #skyDarken: Returns the sky darken modifier.
@@ -74,6 +75,9 @@ Equations also have some variables that can be used.
 - #thunderGradient: How faded in thunder is.
 - #twilightAlpha: Returns how faded in the twilight effect is.
 - #skyAngle: Angle of the sky (Max angle is 360°).
+- #biomeTemperature: Returns the [temperature](https://minecraft.fandom.com/wiki/Biome#Temperature) of the player's current biome.
+- #biomeDownfall: Returns the [downfall](https://minecraft.fandom.com/wiki/Biome#Downfall) of the player's current biome.
+- #biomeHasSnow: Returns if it can snow in the player's current biome.
 - [#isInBiome(...)](https://github.com/fishcute/Celestial/wiki/Equations#isinbiomebiome): Returns 1 if the biome at the player's location is equal to the biome provided. Returns 0 if not.
 - [#distanceToBiome(...)](https://github.com/fishcute/Celestial/wiki/Equations#distancetobiomebiome-optional-searchradius) Returns the distance to the nearest provided biome (Within render distance). Does a three-dimensional search.
 - [#distanceToBiomeIgnoreY(...)](https://github.com/fishcute/Celestial/wiki/Equations#distancetobiomeignoreybiome-optional-searchradius-optional-ylevel) Returns the distance to the nearest provided biome (Within render distance). Does a two-dimensional search (Better for performance).
