@@ -83,3 +83,47 @@ If we wanted to add this value to another value, say "#skyAngle", we would not c
 If we were to add #skyAngle to the value of moonRotation, then the value of that variable would increment by the value of #skyAngle. With this variable above, it will not affect moonRotation, and both values will be added on to each other.
 
 When a resource pack reload occurs, the value of the variable will get reset to its original value.
+
+### Variables with Different Functions
+
+Below is a list of different variables that can be used to perform useful functions. Multiple can be combined to perform specific functions.
+
+In all these examples:
+- `#this` is referring to the variable itself.
+- `#condition` is referring to a condition (Ex. `#isUsing(minecraft:spyglass)`)
+- `#deactivationCondition` is referring to the condition that will reset the trigger when active (Only for trigger variables).
+
+All these examples also assume that any condition variable will return either 0 or 1.
+
+
+**Trigger Variable:** Remains at 1 once a condition is met, and will reset to 0 when a different condition is met.
+
+`((#this + #condition)m1) * (1 - #deactivationCondition)`
+
+**Conditional Increment Variable:** Increments while a condition is met.
+
+`(#this + ([Increment Amount] * #condition))`
+
+**Conditional Reset Increment Variable:** Increments until a condition is met, then resets to 0.
+
+`(#this + [Increment Amount]) * (1 - #condition)`
+
+**Capped Increment Variable:** Increments until the variable reaches a value, then resets to 0. Similar to Conditional Reset Increment Variables.
+
+`(#this + [Increment Amount]) * (#this < [Variable Cap])`
+
+**Toggle Variable:** Toggles between 1 and 0 when a condition is met. Note: This variable will continuously toggle while the condition is met. Using a Single Time Trigger Variable for a condition is recommended. 
+
+`#this + ((#condition = 1) * 1 * (((#this = 1) * -1) + ((#this = 0) * 1)))`
+
+**Single Time Trigger Variable:** Stays active for one update tick when a condition is met, then remains at 2 until a different condition is met.
+
+`((#this + (#condition * (#this = 0)) + (1 * (#this = 1))) * (1 - (#deactivationCondition = 1))M(0))m2`
+
+**Percent Chance Variable**: Returns 1 or 0 depending on a percent chance (Out of 100).
+
+`#random < ([Percent Chance] / 100)`
+
+**Goal Variable**: Increases/decreases by 1 every update tick until it reaches a goal number. Goal number must be a whole number.
+
+`#this + ((#this) > ([Goal Number]) * -1) + ((#this) < ([Goal Number]) * 1)`
