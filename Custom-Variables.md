@@ -93,7 +93,7 @@ In all these examples:
 - `#condition` is referring to a condition (Ex. `#isUsing(minecraft:spyglass)`)
 - `#deactivationCondition` is referring to the condition that will reset the trigger when active (Only for trigger variables).
 
-All these examples also assume that any condition variable will return either 0 or 1.
+All these examples assume that any condition variable will return either 0 or 1.
 
 
 **Trigger Variable:** Remains at 1 once a condition is met, and will reset to 0 when a different condition is met.
@@ -127,3 +127,7 @@ All these examples also assume that any condition variable will return either 0 
 **Goal Variable**: Increases/decreases by 1 every update tick until it reaches a goal number. Goal number must be a whole number.
 
 `#this + ((#this) > ([Goal Number]) * -1) + ((#this) < ([Goal Number]) * 1)`
+
+**Conditional Value Change Variable**: Sets the value of a variable when a condition is met.
+
+`#this * (1 - #condition) + ([New Value] * #condition)`
