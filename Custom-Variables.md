@@ -1,5 +1,7 @@
 Custom variables allow you to decrease the number of calculations made, and make things look cleaner.
 
+Custom variables can also be used to perform [special functions](https://github.com/fishcute/Celestial/wiki/Custom-Variables#variables-with-different-functions).
+
 ***
 
 Custom variables can be registered in [`variables.json`](https://github.com/fishcute/Celestial/wiki/JSON-Files#variablesjson).
@@ -131,3 +133,47 @@ All these examples assume that any condition variable will return either 0 or 1.
 **Conditional Value Change Variable**: Sets the value of a variable when a condition is met.
 
 `#this * (1 - #condition) + ([New Value] * #condition)`
+
+### Conditions
+
+Conditions that return either 1 or 0.
+
+**Not Condition** Returns 1 if `#a` is not equal to 1
+
+`1 - #a`
+
+**Greater Than Condition**: Returns 1 if `#a` is greater than `#b`
+
+`(#a) > (#b)`
+
+**Less Than Condition**: Returns 1 if `#a` is less than `#b`
+
+`(#a) < (#b)`
+
+**Equals Condition**: Returns 1 if `#a` is equal to `#b`
+
+`(#a) = (#b)`
+
+**Greater Than or Equal to Condition**: Returns 1 if `#a` is greater than or equal to `#b`
+
+`((#a) > (#b)) | ((#a) = (#b))`
+
+**Less Than or Equal to Condition**: Returns 1 if `#a` is less than or equal to `#b`
+
+`((#a) < (#b)) | ((#a) = (#b))`
+
+**And Condition**: Returns 1 if `#a` and `#b` are both equal to 1. (Note: There is currently an issue with this condition, and any other conditions that use this condition)
+
+`(#a) & (#b)`
+
+Alternative:
+
+`(#a) * (#b)`
+
+**Or Condition**: Returns 1 if `#a` or `#b` are equal to 1.
+
+`(#a) | (#b)`
+
+**XOr Condition**: Returns 1 if `#a` or `#b` are equal to 1, but not if both are equal to 1.
+
+`((#a) | (#b)) - ((#a) & (#b))`
