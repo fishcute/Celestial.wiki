@@ -15,6 +15,8 @@ There are two types of skyboxes:
 - Simple skyboxes: All sides of the skybox use a single texture. [[More Info]](https://github.com/fishcute/Celestial/wiki/Skybox-Objects#simple-skyboxes)
 - Complex skyboxes: Sides can have different textures, UV mappings, or can be missing. [[More Info]](https://github.com/fishcute/Celestial/wiki/Skybox-Objects#complex-skyboxes)
 
+The scale of skybox objects are still controlled by the `scale` value in `display`.
+
 ## Simple Skyboxes
 Simple skyboxes allow for a low amount of customization, but can be very simple to create.
 
