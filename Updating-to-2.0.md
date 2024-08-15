@@ -25,7 +25,30 @@ Renaming every variable in a Celestial resource pack can take a while, but if yo
 
 Below is a list of all renamed variables and functions:
 
-`rainLevel` -> `rainAlpha`
-Work in Progress
+### Variables
+- `rainLevel` -> `rainAlpha`
+- `thunderGradient` -> `thunderAlpha`
+- `isRightClicking` -> `rightClicking`
+- `isLeftClicking` -> `leftClicking`
+- `isSubmerged` -> `submerged`
+- `getGameTime` -> `gameTime`
+- `getWorldTime` -> `worldTime`
+- `getDayTime` -> `dayTime`
+- `xPos` -> `posX`
+- `yPos` -> `posY`
+- `zPos` -> `posZ`
+
+### Functions
+- `isInBiome(...)` -> `inBiome(...)`
+- `isUsing(...)` -> `rightClickingWith(...)`
+- `isMiningWith(...)` -> `leftClickingWith(...)`
+- `isHolding(...)` -> `holding(...)`
+- `isInArea(...)` -> `inArea(...)`
+- `distanceToBiomeIgnoreY(...)` -> `distanceToBiomeFlat(...)`
+
+Along with this, a few function arguments have changed.
+
+- `distanceToBiome([Distance], [Biome Name]...)`
+- `distanceToBiomeFlat([Distance], [Y Position], [Biome Name]...)`
 
 
