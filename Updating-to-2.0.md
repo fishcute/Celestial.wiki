@@ -45,6 +45,8 @@ Below is a list of all renamed variables and functions:
 - `isHolding(...)` -> `holding(...)`
 - `isInArea(...)` -> `inArea(...)`
 - `distanceToBiomeIgnoreY(...)` -> `distanceToBiomeFlat(...)`
+- `()m()` -> `min(x, y)`
+- `()M()` -> `max(x, y)`
 
 Along with this, a few function arguments have changed.
 
