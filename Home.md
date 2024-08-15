@@ -1,4 +1,4 @@
-![logo](https://i.imgur.com/R67eF8R.png)
+![logo](https://raw.githubusercontent.com/fishcute/Celestial/main/modpage/logo.png)
 
 ## This wiki is currently updated for version 1.3.5
 
