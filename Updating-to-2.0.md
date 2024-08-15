@@ -26,10 +26,6 @@ Renaming every variable in a Celestial resource pack can take a while, but if yo
 Below is a list of all renamed variables and functions:
 
 `rainLevel` -> `rainAlpha`
-`` -> ``
-`` -> ``
-`` -> ``
-`` -> ``
-`` -> ``
+
 
 
