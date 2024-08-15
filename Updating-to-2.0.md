@@ -53,4 +53,13 @@ Along with this, a few function arguments have changed.
 - `distanceToBiome([Distance], [Biome Name]...)`
 - `distanceToBiomeFlat([Distance], [Y Position], [Biome Name]...)`
 
+## Color Entries
+Color entries have received a few small changes.
+- `alpha` has been renamed to `ratio`
+- `inherit` has been removed. Instead, use the respective color variable (`#skyColor`, `#fogColor`).
 
+## Celestial Objects
+Blank values in Celestial objects have been given new default values that are greater than zero. Some populate objects (ex. stars in the demo packs) may rely on these values defaulting to zero, so it may be necessary to manually set these values to zero in the celestial object file.
+
+##Twilight Settings
+Twilight settings in the [environment settings](https://github.com/fishcute/Celestial/wiki/Environment-Details#entries) have been deprecated, and will be removed in a future update. An alternative solution for twilight has been added in this update, so it is recommended to use this if anything in your resource pack relies on these settings.
