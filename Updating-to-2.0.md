@@ -63,3 +63,6 @@ Blank values in Celestial objects have been given new default values that are gr
 
 ## Twilight Settings
 Twilight settings in the [environment settings](https://github.com/fishcute/Celestial/wiki/Environment-Details#entries) have been deprecated, and will be removed in a future update. An alternative solution for twilight has been added in this update, so it is recommended to use this if anything in your resource pack relies on these settings.
+
+## Final Notes
+If you have any difficulties updating your resource pack, or even have the smallest questions, do not be afraid to ask for help on the [discord](https://discord.gg/9KsHkDE6u2)!
