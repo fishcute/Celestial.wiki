@@ -39,11 +39,11 @@ Example:
 	"base_color": "#ffffff",
 	"colors": [{
 			"color": "ff0000",
-			"alpha": "1 - #dayLight"
+			"ratio": "1 - dayLight"
 		},
 		{
 			"color": "0800ff",
-			"alpha": "#isHolding(stone)"
+			"ratio": "holding('stone')"
 		}
 	]
 }
@@ -59,7 +59,7 @@ Another Example:
 	"base_color": "inherit",
 	"colors": [{
 			"color": "c4ac6a",
-			"alpha": "#distanceToBiome(desert)"
+			"ratio": "distanceToBiome('desert')"
 		}
 	]
 }
@@ -75,5 +75,5 @@ An entry in the colors list.
 
 ### Entries:
 - `color`, _String/HEX Color_: The color that will override the base color.
-- `alpha`, _Equation_: The alpha/prominence of the color. If this value is equal to 1, it will completely override the base color and any other color entries before this entry. If this value is 0, it will not be present at all.
+- `ratio`, _Equation_: The alpha/prominence of the color. If this value is equal to 1, it will completely override the base color and any other color entries before this entry. If this value is 0, it will not be present at all.
 
