@@ -6,11 +6,11 @@ Equations are strings that will be parsed into numbers. Equations can also be pa
 
 Some examples of equations:
 
-`"scale": "#yPos / 4"`
+`"scale": "posY / 4"`
 
-`"alpha": "#isUsing(minecraft:spyglass) | #isUsing(minecraft:glass)"` 
+`"alpha": "rightClickingWith('minecraft:spyglass') | rightClickingWith('minecraft:glass)'"` 
 
-`"distance": "print(10 * #dayLight)"`
+`"distance": "print(10 * dayLight)"`
 
 `"pos_x": 5`
 
@@ -34,74 +34,74 @@ Currently, equations support a variety of math functions:
 - print(): Sends an actionbar message with whatever value is in the parenthesis, and returns the value too.
 - printnv(): Sends an actionbar message with whatever value is in the parenthesis, but returns a value of 0.
 - (a)^(b): Returns (a) to the power of (b).
-- (a)m(b): Returns the smallest number. (Will be deprecated soon)
-- (a)M(b): Returns the largest number. (Will be deprecated soon)
 - (a)&(b): Returns 1 if a and b are equal to 1. Returns 0 if not.
 - (a)|(b): Returns 1 if a or b are equal to 1. Returns 0 if not.
 - (a)=(b): Returns 1 if a and b are equal to each other. Returns 0 if not.
 - (a)>(b): Returns 1 if a is greater than b. Returns 0 if not.
 - (a)<(b): Returns 1 if a is less than b. Returns 0 if not.
+- min(a, b): Returns the smallest number.
+- max(a, b): Returns the largest number.
+- clamp(x, min, max): Clamps a number between two values.
 
 ## Variables
 
 Equations also have some variables that can be used.
 
 ### Player Variables
-- #xPos: X position of the player
-- #yPos: Y position of the player
-- #zPos: Z position of the player
-- #headYaw: Yaw of the player's head (-180° to 180°).
-- #headPitch: Pitch of the player's head (-180° to 180°).
-- #isLeftClicking: Returns 1 if the player is holding left-click. Returns 0 if not.
-- #isRightClicking: Returns 1 if the player is holding right-click. Returns 0 if not.
-- #isSubmerged: Checks if the player is submerged in water. Returns 1 if true, and 0 if false.
-- [#isUsing(...)](https://github.com/fishcute/Celestial/wiki/Equations#isusingitem): Checks if the player is right-clicking with an item (Does not work with offhand yet). Returns 1 if true, and 0 if false.
-- [#isHolding(...)](https://github.com/fishcute/Celestial/wiki/Equations#isholdingitem): Checks if the player is holding an item (Does not work with offhand yet). Returns 1 if true, and 0 if false.
-- [#isMiningWith(...)](https://github.com/fishcute/Celestial/wiki/Equations#isminingwithitem): Checks if the player is left-clicking with an item (Does not work with offhand yet). Returns 1 if true, and 0 if false.
-- [#distanceTo(...)](https://github.com/fishcute/Celestial/wiki/Equations#distancetox-y-z): Returns the distance from the player to a coordinate.
-- [#isInArea(...)](https://github.com/fishcute/Celestial/wiki/Equations#isinareax1-y1-z1-x2-y2-z2): Returns 1 if the player is within an area defined by two coordinate points. Returns 0 if not.
-- [#distanceToArea(...)](https://github.com/fishcute/Celestial/wiki/Equations#distancetoareax1-y1-z1-x2-y2-z2). Returns the distance from the player to the edge of an area.
+- posX: X position of the player
+- posY: Y position of the player
+- posZ: Z position of the player
+- headYaw: Yaw of the player's head (-180° to 180°).
+- headPitch: Pitch of the player's head (-180° to 180°).
+- isLeftClicking: Returns 1 if the player is holding left-click. Returns 0 if not.
+- isRightClicking: Returns 1 if the player is holding right-click. Returns 0 if not.
+- isSubmerged: Checks if the player is submerged in water. Returns 1 if true, and 0 if false.
+- [rightClickingWith(...)](https://github.com/fishcute/Celestial/wiki/Equations#isusingitem): Checks if the player is right-clicking with an item (Does not work with offhand yet). Returns 1 if true, and 0 if false.
+- [holding(...)](https://github.com/fishcute/Celestial/wiki/Equations#isholdingitem): Checks if the player is holding an item (Does not work with offhand yet). Returns 1 if true, and 0 if false.
+- [leftClickingWith(...)](https://github.com/fishcute/Celestial/wiki/Equations#isminingwithitem): Checks if the player is left-clicking with an item (Does not work with offhand yet). Returns 1 if true, and 0 if false.
+- [distanceTo(...)](https://github.com/fishcute/Celestial/wiki/Equations#distancetox-y-z): Returns the distance from the player to a coordinate.
+- [inArea(...)](https://github.com/fishcute/Celestial/wiki/Equations#isinareax1-y1-z1-x2-y2-z2): Returns 1 if the player is within an area defined by two coordinate points. Returns 0 if not.
+- [distanceToArea(...)](https://github.com/fishcute/Celestial/wiki/Equations#distancetoareax1-y1-z1-x2-y2-z2). Returns the distance from the player to the edge of an area.
 
 ### World Variables
-- #dayLight: Gets the daylight of the world.
-- #starAlpha: Gets the brightness of stars.
-- #rainGradient: How faded in precipitation is.
-- #getGameTime: Gets the total time of the game instance.
-- #getWorldTime: Gets the total time of the world.
-- #getDayTime: Gets the time of the day.
-- #moonPhase: Returns the phase of the moon.
-- #skyDarken: Returns the sky darken modifier.
-- #lightningFlashTime: Returns the duration of the lightning flash effect.
-- #thunderGradient: How faded in thunder is.
-- #twilightAlpha: Returns how faded in the twilight effect is.
-- #skyAngle: Angle of the sky (Max angle is 360°).
-- #biomeTemperature: Returns the [temperature](https://minecraft.wiki/w/Biome#Temperature) of the player's current biome.
-- #biomeDownfall: Returns the [downfall](https://minecraft.wiki/w/Biome#Downfall) of the player's current biome.
-- #biomeHasSnow: Returns 1 if it can snow in the player's current biome. Returns 0 if not.
-- [#isInBiome(...)](https://github.com/fishcute/Celestial/wiki/Equations#isinbiomebiome): Returns 1 if the biome at the player's location is equal to the biome provided. Returns 0 if not.
-- [#distanceToBiome(...)](https://github.com/fishcute/Celestial/wiki/Equations#distancetobiomebiome-optional-searchradius) Returns the distance to the nearest provided biome (Within render distance). Does a three-dimensional search.
-- [#distanceToBiomeIgnoreY(...)](https://github.com/fishcute/Celestial/wiki/Equations#distancetobiomeignoreybiome-optional-searchradius-optional-ylevel) Returns the distance to the nearest provided biome (Within render distance). Does a two-dimensional search (Better for performance).
+- dayLight: Gets the daylight of the world.
+- starAlpha: Gets the brightness of stars.
+- rainAlpha: How faded in precipitation is.
+- gameTime: Gets the total time of the game instance.
+- worldTime: Gets the total time of the world.
+- dayTime: Gets the time of the day.
+- moonPhase: Returns the phase of the moon.
+- skyDarken: Returns the sky darken modifier.
+- lightningFlashTime: Returns the duration of the lightning flash effect.
+- thunderAlpha: How faded in thunder is.
+- twilightAlpha: Returns how faded in the twilight effect is.
+- skyAngle: Angle of the sky (Max angle is 360°).
+- biomeTemperature: Returns the [temperature](https://minecraft.wiki/w/Biome#Temperature) of the player's current biome.
+- biomeDownfall: Returns the [downfall](https://minecraft.wiki/w/Biome#Downfall) of the player's current biome.
+- biomeHasSnow: Returns 1 if it can snow in the player's current biome. Returns 0 if not.
+- [inBiome(...)](https://github.com/fishcute/Celestial/wiki/Equations#isinbiomebiome): Returns 1 if the biome at the player's location is equal to the biome provided. Returns 0 if not.
+- [distanceToBiome(...)](https://github.com/fishcute/Celestial/wiki/Equations#distancetobiomebiome-optional-searchradius) Returns the distance to the nearest provided biome (Within render distance). Does a three-dimensional search.
+- [distanceToBiomeFlat(...)](https://github.com/fishcute/Celestial/wiki/Equations#distancetobiomeignoreybiome-optional-searchradius-optional-ylevel) Returns the distance to the nearest provided biome (Within render distance). Does a two-dimensional search (Better for performance).
 
 ### Math Variables
-- #maxInteger: Returns the maximum integer possible.
-- #pi: Returns the value of pi.
-- #random: Returns a random double from 0 to 1.
+- maxInteger: Returns the maximum integer possible.
+- pi: Returns the value of pi.
+- random: Returns a random double from 0 to 1.
 
 ### Real World Variables
-- #localDayOfYear: Returns the local day of the year (Out of 365 days).
-- #localDayOfMonth: Returns the local day of the month (Out of 28 to 31 days).
-- #localDayOfWeek: Returns the local day of the week (Out of 7 days).
-- #localMonth: Returns the local month of the year (Out of 12 months).
-- #localYear: Returns the local year.
-- #localSecondOfHour: Returns the local second of the hour (Out of 3600).
-- #localMinuteOfHour: Returns the local minute of the hour (Out of 60).
-- #localSecondOfDay: Returns the local second of the day (Out of 86400).
-- #localMinuteOfDay: Returns the local minute of the day (Out of 1440).
-- #localHour: Returns the local hour of the day (Out of 24).
+- localDayOfYear: Returns the local day of the year (Out of 365 days).
+- localDayOfMonth: Returns the local day of the month (Out of 28 to 31 days).
+- localDayOfWeek: Returns the local day of the week (Out of 7 days).
+- localMonth: Returns the local month of the year (Out of 12 months).
+- localYear: Returns the local year.
+- localSecondOfHour: Returns the local second of the hour (Out of 3600).
+- localMinuteOfHour: Returns the local minute of the hour (Out of 60).
+- localSecondOfDay: Returns the local second of the day (Out of 86400).
+- localMinuteOfDay: Returns the local minute of the day (Out of 1440).
+- localHour: Returns the local hour of the day (Out of 24).
 
 ### Other Variables
-- #tickDelta: Gets the tick delta.
-
+- tickDelta: Gets the tick delta.
 
 Some equations can also have unique variables for their own cases.
 
