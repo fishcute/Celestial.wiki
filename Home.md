@@ -92,7 +92,6 @@ A json element. There will usually be an explanation available as to how the JSO
 Example:
 ```
 "skybox": {
-	"texture": "celestial:sky/overworld/objects/skybox_texture.png",
 	"uv_size": "16",
 	"texture_width": "48",
 	"texture_height": "32"
@@ -106,11 +105,11 @@ Example:
 "colors": [
 	{
 		"color": "ff0000",
-		"alpha": "1 - #dayLight"
+		"alpha": "1 - dayLight"
 	},
 	{
 		"color": "0800ff",
-		"alpha": "#isHolding(stone)"
+		"alpha": "holding(stone)"
 	}
 ]
 ```
@@ -119,7 +118,7 @@ Can be entered as a double or a string. If entered as a string, it will be solve
 
 Examples:
 ```
-"scale": "(#dayLight + 10) / 2"
+"scale": "(dayLight + 10) / 2"
 ```
 Or...
 ```
@@ -144,7 +143,7 @@ Or...
 	"base_color": "#ffffff",
 	"colors": [{
 			"color": "0000ff",
-			"alpha": "#dayLight"
+			"ratio": "dayLight"
 		}
 	]
 }
@@ -171,7 +170,7 @@ Why this was removed: In versions above 1.2, [skybox objects](https://github.com
 
 ***
 
-Download the template resource pack [here](https://github.com/fishcute/Celestial/raw/forgefabric-1.2-1.19/TemplateResourcePack1.2.zip)
+(Not Up to Date) Download the template resource pack [here](https://github.com/fishcute/Celestial/raw/forgefabric-1.2-1.19/TemplateResourcePack1.2.zip)
 
 The template resource pack includes all vanilla features (Nothing should appear different), and allows for them to be customized or removed.
 
