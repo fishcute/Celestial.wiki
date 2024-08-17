@@ -9,5 +9,5 @@ All `rotation` entries have a common format. This will go over that format.
 - `base_degrees_z`, _Equation_: The base Z degrees of the rotation.
 
 ### Base degrees
-Base degrees are the rotations applied before any transformations occur. This allows for more control over rotations, but does not need to be used for basic rotations. By default, the base rotation is -90, 0, -90.
+Base degrees are the rotations applied before any transformations occur. This allows for more control over rotations, but does not need to be used for basic rotations. By default, the base rotation is 0, 0, 0.
 
