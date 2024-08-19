@@ -1,6 +1,7 @@
 ![logo](https://raw.githubusercontent.com/fishcute/Celestial/main/modpage/logo.png)
 
-# This wiki is currently updated for version 1.3.5, which is NOT the latest version. It will be updated in the following days!
+# This wiki is mostly updated for 2.0. However, new features added in 2.0 have not been documented yet.
+**If there is something incorrect in the wiki, please let us know!**
 
 A Minecraft mod for Fabric and Forge that allows you to customize the sky.
 
