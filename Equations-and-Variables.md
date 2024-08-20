@@ -56,12 +56,12 @@ Equations also have some variables that can be used.
 - isLeftClicking: Returns 1 if the player is holding left-click. Returns 0 if not.
 - isRightClicking: Returns 1 if the player is holding right-click. Returns 0 if not.
 - isSubmerged: Checks if the player is submerged in water. Returns 1 if true, and 0 if false.
-- [rightClickingWith(...)](https://github.com/fishcute/Celestial/wiki/Equations#isusingitem): Checks if the player is right-clicking with an item (Does not work with offhand yet). Returns 1 if true, and 0 if false.
-- [holding(...)](https://github.com/fishcute/Celestial/wiki/Equations#isholdingitem): Checks if the player is holding an item (Does not work with offhand yet). Returns 1 if true, and 0 if false.
-- [leftClickingWith(...)](https://github.com/fishcute/Celestial/wiki/Equations#isminingwithitem): Checks if the player is left-clicking with an item (Does not work with offhand yet). Returns 1 if true, and 0 if false.
-- [distanceTo(...)](https://github.com/fishcute/Celestial/wiki/Equations#distancetox-y-z): Returns the distance from the player to a coordinate.
-- [inArea(...)](https://github.com/fishcute/Celestial/wiki/Equations#isinareax1-y1-z1-x2-y2-z2): Returns 1 if the player is within an area defined by two coordinate points. Returns 0 if not.
-- [distanceToArea(...)](https://github.com/fishcute/Celestial/wiki/Equations#distancetoareax1-y1-z1-x2-y2-z2). Returns the distance from the player to the edge of an area.
+- [rightClickingWith(...)](https://github.com/fishcute/Celestial/wiki/Equations-and-Variables#rightclickingwithitem): Checks if the player is right-clicking with an item (Does not work with offhand yet). Returns 1 if true, and 0 if false.
+- [holding(...)](https://github.com/fishcute/Celestial/wiki/Equations-and-Variables#holdingitem): Checks if the player is holding an item (Does not work with offhand yet). Returns 1 if true, and 0 if false.
+- [leftClickingWith(...)](https://github.com/fishcute/Celestial/wiki/Equations-and-Variables#leftclickingwithitem): Checks if the player is left-clicking with an item (Does not work with offhand yet). Returns 1 if true, and 0 if false.
+- [distanceTo(...)](https://github.com/fishcute/Celestial/wiki/Equations-and-Variables#distancetox-y-z): Returns the distance from the player to a coordinate.
+- [inArea(...)](https://github.com/fishcute/Celestial/wiki/Equations-and-Variables#inareax1-y1-z1-x2-y2-z2): Returns 1 if the player is within an area defined by two coordinate points. Returns 0 if not.
+- [distanceToArea(...)](https://github.com/fishcute/Celestial/wiki/Equations-and-Variables#distancetoareax1-y1-z1-x2-y2-z2). Returns the distance from the player to the edge of an area.
 
 ### World Variables
 - dayLight: Gets the daylight of the world.
@@ -79,9 +79,9 @@ Equations also have some variables that can be used.
 - biomeTemperature: Returns the [temperature](https://minecraft.wiki/w/Biome#Temperature) of the player's current biome.
 - biomeDownfall: Returns the [downfall](https://minecraft.wiki/w/Biome#Downfall) of the player's current biome.
 - biomeHasSnow: Returns 1 if it can snow in the player's current biome. Returns 0 if not.
-- [inBiome(...)](https://github.com/fishcute/Celestial/wiki/Equations#isinbiomebiome): Returns 1 if the biome at the player's location is equal to the biome provided. Returns 0 if not.
-- [distanceToBiome(...)](https://github.com/fishcute/Celestial/wiki/Equations#distancetobiomebiome-optional-searchradius) Returns the distance to the nearest provided biome (Within render distance). Does a three-dimensional search.
-- [distanceToBiomeFlat(...)](https://github.com/fishcute/Celestial/wiki/Equations#distancetobiomeignoreybiome-optional-searchradius-optional-ylevel) Returns the distance to the nearest provided biome (Within render distance). Does a two-dimensional search (Better for performance).
+- [inBiome(...)](https://github.com/fishcute/Celestial/wiki/Equations-and-Variables#inbiomebiome): Returns 1 if the biome at the player's location is equal to the biome provided. Returns 0 if not.
+- [distanceToBiome(...)](https://github.com/fishcute/Celestial/wiki/Equations-and-Variables#distancetobiomesearchradius-biome) Returns the distance to the nearest provided biome (Within render distance). Does a three-dimensional search.
+- [distanceToBiomeFlat(...)](https://github.com/fishcute/Celestial/wiki/Equations-and-Variables#distancetobiomeflatsearchradius-ylevel-biome) Returns the distance to the nearest provided biome (Within render distance). Does a two-dimensional search (Better for performance).
 
 ### Math Variables
 - maxInteger: Returns the maximum integer possible.
