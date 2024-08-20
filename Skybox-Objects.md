@@ -23,7 +23,6 @@ Simple skyboxes allow for a low amount of customization, but can be very simple 
 ***
 
 ### Entries:
-- `texture`, _File path_: The texture of the skybox. If this entry does not exist, it will attempt to get the texture from the celestial object `texture` entry instead.
 - `uv_size`, _Equation_: The size of the UV of each side on the skybox.
 - `texture_width`, _Equation_: (Optional) The width (in pixels) of the entire texture (Not the width of the side UV). Should be the UV size multiplied by 3.
 - `texture_height`, _Equation_: (Optional) The height (in pixels) of the entire texture (Not the height of the side UV). Should be the UV size multiplied by 2.
@@ -39,7 +38,6 @@ Simple skybox textures are formatted like below:
 Example:
 ```
 "skybox": {
-	"texture": "celestial:sky/overworld/objects/skybox_texture.png",
 	"uv_size": "16",
 	"texture_width": "48",
 	"texture_height": "32"
