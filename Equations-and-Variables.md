@@ -109,20 +109,20 @@ Some equations can also have unique variables for their own cases.
 Unlike normal variables, special variables accept arguments that will determine the value of the variable.
 ***
 
-### #isUsing(item)
+### rightClickingWith('item')
 
 Checks if the player is holding right-click with an item. Returns 1 if true, and returns 0 if false.
 
 This variable must have an item ID in the parentheses. A namespace can be included (minecraft:), and items from other mods can be used.
 
 Examples:
-- #isUsing(minecraft:spyglass)
-- #isUsing(stick)
-- #isUsing(botania:tiny_potato)
+- rightClickingWith('minecraft:spyglass')
+- rightClickingWith('stick')
+- rightClickingWith('botania:tiny_potato')
 
 ***
 
-### #isHolding(item): 
+### holding('item'): 
 
 Checks if the player is holding an item. Returns 1 if true, and returns 0 if false.
 
@@ -130,12 +130,12 @@ This variable must have an item ID in the parentheses. A namespace can be includ
 
 Examples:
 
-- #isHolding(minecraft:air)
-- #isHolding(diamond_sword)
+- holding('minecraft:air')
+- holding('diamond_sword')
 
 ***
 
-### #isMiningWith(item): 
+### leftClickingWith('item'): 
 
 Checks if the player is holding left-click with an item. Returns 1 if true, and returns 0 if false.
 
@@ -143,12 +143,12 @@ This variable must have an item ID in the parentheses. A namespace can be includ
 
 Examples:
 
-- #isMiningWith(diamond_pickaxe)
-- #isMiningWith(mekanism:atomic_disassembler)
+- leftClickingWith('diamond_pickaxe')
+- leftClickingWith('mekanism:atomic_disassembler')
 
 ***
 
-### #distanceTo(x, y, z): 
+### distanceTo(x, y, z): 
 
 Returns the distance (in blocks) to a point of coordinates.
 
@@ -156,12 +156,12 @@ This variable must have three numbers in the parentheses.
 
 Examples:
 
-- #distanceTo(0, 0, 0)
-- #distanceTo(1000.0, 126, 15.5)
+- distanceTo(0, 0, 0)
+- distanceTo(1000.0, 126, 15.5)
 
 ***
 
-### #isInArea(x1, y1, z1, x2, y2, z2): 
+### inArea(x1, y1, z1, x2, y2, z2): 
 
 Returns if the player is inside of a cube area. Returns 1 if true, and returns 0 if false.
 
@@ -169,12 +169,12 @@ This variable must have six numbers in the parentheses.
 
 Examples:
 
-- #isInArea(-1, -1, -1, 1, 1, 1)
-- #isInArea(-500, -64, -500, 500, 319, 500)
+- inArea(-1, -1, -1, 1, 1, 1)
+- inArea(-500, -64, -500, 500, 319, 500)
 
 ***
 
-### #distanceToArea(x1, y1, z1, x2, y2, z2): 
+### distanceToArea(x1, y1, z1, x2, y2, z2): 
 
 Returns the distance (in blocks) a player is to a cube area.
 
@@ -182,28 +182,29 @@ This variable must have six numbers in the parentheses.
 
 Examples:
 
-- #distanceToArea(-500, -1, -500, 0, 1, 0)
-- #distanceToArea(-2.5, -2.5, -2.5, 2.5, 2.5, 2.5)
+- distanceToArea(-500, -1, -500, 0, 1, 0)
+- distanceToArea(-2.5, -2.5, -2.5, 2.5, 2.5, 2.5)
 
 ***
 
-### #isInBiome(biome):
+### inBiome('biome'...):
 
 Returns 1 if the player is in the biome provided, and 0 if not.
 
-This variable must have a biome name in the parentheses. A namespace can be included, and biomes from other mods can be used.
+This variable must have at least one biome name in the parentheses. A namespace can be included, and biomes from other mods can be used.
 
 Examples:
 
-- #isInBiome(plains)
-- #isInBiome(twilightforest:thornlands)
+- inBiome('plains')
+- inBiome('twilightforest:thornlands')
+- inBiome('desert', 'badlands', 'savanna')
 
 *** 
-### #distanceToBiome(biome, (Optional) searchRadius)
+### distanceToBiome(searchRadius, 'biome'...)
 
 Returns how near the player is to a biome (Returns a value from 0 to 1).
 
-This variable must have a biome name in the parentheses, but the second argument, searchRadius, is optional (Default is 6). A namespace for the biome argument can be included, and biomes from other mods can be used.
+This variable must have at least one biome name in the parentheses. A namespace for the biome argument can be included, and biomes from other mods can be used.
 
 searchRadius determines the radius of the check. If this number is set to 3, it will search in a diameter of 6 blocks.
 
@@ -212,15 +213,16 @@ The search will also be done in a three dimensional area, which can makes this f
 For search radiuses above 15 blocks, it is **strongly** recommended to use the [#distanceToBiomeIgnoreY](https://github.com/fishcute/Celestial/wiki/Equations#distancetobiomeignoreybiome-optional-searchradius-optional-ylevel) variable.
 
 Examples:
-- #distanceToBiome(minecraft:desert)
-- #distanceToBiome(byg:frosted_taiga, 3)
+- distanceToBiome(6, 'minecraft:desert')
+- distanceToBiome(3, 'byg:frosted_taiga')
+- distanceToBiome(5, 'minecraft:snowy_taiga', 'minecraft:taiga')
 
 ***
-### #distanceToBiomeIgnoreY(biome, (Optional) searchRadius, (Optional) yLevel)
+### distanceToBiomeFlat(searchRadius, yLevel, 'biome'...)
 
 Returns how near the player is to a biome (Returns a value from 0 to 1), using a set Y level.
 
-This variable must have a biome name in the parentheses, but the second and third arguments, searchRadius and yLevel, are optional. By default, the searchRadius is 6, and yLevel is the player's Y level. A namespace for the biome argument can be included, and biomes from other mods can be used.
+This variable must have at least one biome name in the parentheses. A namespace for the biome argument can be included, and biomes from other mods can be used.
 
 searchRadius determines the radius of the check. If this number is set to 3, it will search in a diameter of 6 blocks.
 
@@ -229,7 +231,7 @@ This variable only does a two dimensional search, but is significantly better fo
 Can effectively search with radiuses up to 110.
 
 Examples:
-- #distanceToBiomeIgnoreY(river)
-- #distanceToBiomeIgnoreY(minecraft:ocean, 60)
-- #distanceToBiomeIgnoreY(minecraft:beach, 20, 80)
+- distanceToBiomeFlat(10, 70, 'river')
+- distanceToBiomeFlat(60, posY, 'minecraft:ocean')
+- distanceToBiomeFlat(80, 100, 'minecraft:beach')
 
