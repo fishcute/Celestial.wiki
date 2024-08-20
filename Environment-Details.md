@@ -5,8 +5,8 @@ The environment details section in [`sky.json`](https://github.com/fishcute/Cele
 ### Entries:
 - `fog_color`, _Color Entry_: The hex color of fog.
 - `sky_color`, _Color Entry_: The hex color of the sky.
-- `twilight_color`, _Color Entry_: The hex color of sunrises/sunsets **(Depreciated, will be removed soon)**.
-- `twilight_alpha`, _Equation_: The alpha value of sunrises/sunsets **(Depreciated, will be removed soon)**.
+- `twilight_color`, _Color Entry_: The hex color of sunrises/sunsets **(Deprecated, will be removed soon)**.
+- `twilight_alpha`, _Equation_: The alpha value of sunrises/sunsets **(Deprecated, will be removed soon)**.
 - `clouds`, _JSON Object_: Details for cloud rendering. [[More details]](https://github.com/fishcute/Celestial/wiki/Environment-Details#cloud-details)
 - `fog`, _JSON Object_: Details for fog rendering. [[More details]](https://github.com/fishcute/Celestial/wiki/Environment-Details#fog-details)
 - `void_culling_level`, _Equation_: How high or low the void culling effect should appear.
