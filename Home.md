@@ -9,6 +9,16 @@ If you find anything missing or incorrect, please create an issue or ping me on 
 
 ***
 
+Download the template resource pack [here](https://github.com/fishcute/Celestial/raw/main/TemplateResourcePack2.0.zip)
+
+The template resource pack includes all vanilla features (Nothing should appear different), and allows for them to be customized or removed.
+
+Confused, or don't know what to do? [Check out the demo packs](https://www.curseforge.com/minecraft/texture-packs/celestial-demo-packs)
+
+If you need assistance, or have a question about something, feel free to [ask on the discord](https://discord.gg/9KsHkDE6u2).
+
+***
+
 Celestial uses resource packs to customize the sky.
 
 Celestial can be reloaded using F3-T, or by using the reload keybind, which is by default F10 (This will not reload textures. In order to apply changes to textures, use F3-T).
@@ -168,13 +178,3 @@ Why this was removed: In versions above 1.0.1, stars can be created using [celes
 [Sky render types (1.2-)](https://github.com/fishcute/Celestial/wiki/%5BRemoved%5D-Sky-Render-Type)
 
 Why this was removed: In versions above 1.2, [skybox objects](https://github.com/fishcute/Celestial/wiki/Skybox-Objects) can now be created.
-
-***
-
-(Not Up to Date) Download the template resource pack [here](https://github.com/fishcute/Celestial/raw/forgefabric-1.2-1.19/TemplateResourcePack1.2.zip)
-
-The template resource pack includes all vanilla features (Nothing should appear different), and allows for them to be customized or removed.
-
-Confused, or don't know what to do? [Check out the demo packs](https://www.curseforge.com/minecraft/texture-packs/celestial-demo-packs)
-
-If you need assistance, or have a question about something, feel free to [ask on the discord](https://discord.gg/9KsHkDE6u2).
