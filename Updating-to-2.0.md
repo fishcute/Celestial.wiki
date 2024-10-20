@@ -26,7 +26,7 @@ Renaming every variable in a Celestial resource pack can take a while, but if yo
 Below is a list of all renamed variables and functions:
 
 ### Variables
-- `rainLevel` -> `rainAlpha`
+- `rainLevel` -> `rainAlpha` (This variable now returns the actual rain level instead. To get what was outputted in previous versions, use `1 - rainAlpha` instead)
 - `thunderGradient` -> `thunderAlpha`
 - `isRightClicking` -> `rightClicking`
 - `isLeftClicking` -> `leftClicking`
