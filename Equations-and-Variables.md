@@ -75,7 +75,7 @@ Equations also have some variables that can be used.
 - lightningFlashTime: Returns the duration of the lightning flash effect.
 - thunderAlpha: How faded in thunder is.
 - twilightAlpha: Returns how faded in the twilight effect is.
-- skyAngle: Angle of the sky (Max angle is 360°).
+- skyAngle: Angle of the sky (0-360).
 - biomeTemperature: Returns the [temperature](https://minecraft.wiki/w/Biome#Temperature) of the player's current biome.
 - biomeDownfall: Returns the [downfall](https://minecraft.wiki/w/Biome#Downfall) of the player's current biome.
 - biomeHasSnow: Returns 1 if it can snow in the player's current biome. Returns 0 if not.
