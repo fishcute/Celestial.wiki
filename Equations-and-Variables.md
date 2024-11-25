@@ -69,7 +69,7 @@ Equations also have some variables that can be used.
 - rainAlpha: How faded in precipitation is.
 - gameTime: Gets the total time of the game instance.
 - worldTime: Gets the total time of the world.
-- dayTime: Gets the time of the day.
+- dayTime: Gets the time of the day (0-24000).
 - moonPhase: Returns the phase of the moon.
 - skyDarken: Returns the sky darken modifier.
 - lightningFlashTime: Returns the duration of the lightning flash effect.
