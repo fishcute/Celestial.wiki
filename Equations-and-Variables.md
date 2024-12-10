@@ -19,20 +19,20 @@ Equations must be written as strings to use functions, variables, and mathematic
 ## Functions
 
 Currently, equations support a variety of math functions:
-- sqrt(): Returns the square root of a number.
-- sin(): Sine (Value is converted to radians)
-- cos(): Cosine (Value is converted to radians)
-- tan(): Tangent (Value is converted to radians)
-- floor(): Rounds down a number to the closest integer.
-- ceil(): Rounds up a number to the closest integer.
-- round(): Rounds a number to the closest integer.
-- abs(): Returns the absolute value of a number.
-- radians(): Returns an angle converted to radians.
-- arcsin(): Arcsine (Value is converted to radians)
-- arccos(): Arccosine (Value is converted to radians)
-- arctan(): Arctangent (Value is converted to radians)
-- print(): Sends an actionbar message with whatever value is in the parenthesis, and returns the value too.
-- printnv(): Sends an actionbar message with whatever value is in the parenthesis, but returns a value of 0.
+- sqrt(x): Returns the square root of a number.
+- sin(x): Sine (Value is converted to radians)
+- cos(x): Cosine (Value is converted to radians)
+- tan(x): Tangent (Value is converted to radians)
+- floor(x): Rounds down a number to the closest integer.
+- ceil(x): Rounds up a number to the closest integer.
+- round(x): Rounds a number to the closest integer.
+- abs(x): Returns the absolute value of a number.
+- radians(x): Returns an angle converted to radians.
+- arcsin(x): Arcsine (Value is converted to radians)
+- arccos(x): Arccosine (Value is converted to radians)
+- arctan(x): Arctangent (Value is converted to radians)
+- print(x): Sends an actionbar message with whatever value is in the parenthesis, and returns the value too.
+- printnv(x): Sends an actionbar message with whatever value is in the parenthesis, but returns a value of 0.
 - (a)^(b): Returns (a) to the power of (b).
 - (a)&(b): Returns 1 if a and b are equal to 1. Returns 0 if not.
 - (a)|(b): Returns 1 if a or b are equal to 1. Returns 0 if not.
@@ -42,6 +42,8 @@ Currently, equations support a variety of math functions:
 - min(a, b): Returns the smallest number.
 - max(a, b): Returns the largest number.
 - clamp(x, min, max): Clamps a number between two values.
+- modulo(x, divisor): Returns the remainder of a value divided by a divisor.
+- repeat(x, min, max): Wraps a number within a range, and repeats it cyclically when it exceeds the bounds.
 
 ## Variables
 
