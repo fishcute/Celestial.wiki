@@ -130,6 +130,8 @@ All these examples assume that any condition variable will return either 0 or 1.
 
 `#this + ((#this) > ([Goal Number]) * -1) + ((#this) < ([Goal Number]) * 1)`
 
+For a custom increment amount, replace the `1` present in the equation.
+
 **Conditional Value Change Variable**: Sets the value of a variable when a condition is met.
 
 `#this * (1 - #condition) + ([New Value] * #condition)`
