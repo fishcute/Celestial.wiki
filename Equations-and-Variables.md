@@ -55,9 +55,9 @@ Equations also have some variables that can be used.
 - posZ: Z position of the player
 - headYaw: Yaw of the player's head (-180° to 180°).
 - headPitch: Pitch of the player's head (-180° to 180°).
-- isLeftClicking: Returns 1 if the player is holding left-click. Returns 0 if not.
-- isRightClicking: Returns 1 if the player is holding right-click. Returns 0 if not.
-- isSubmerged: Checks if the player is submerged in water. Returns 1 if true, and 0 if false.
+- leftClicking: Returns 1 if the player is holding left-click. Returns 0 if not.
+- rightClicking: Returns 1 if the player is holding right-click. Returns 0 if not.
+- submerged: Checks if the player is submerged in water. Returns 1 if true, and 0 if false.
 - [rightClickingWith(...)](https://github.com/fishcute/Celestial/wiki/Equations-and-Variables#rightclickingwithitem): Checks if the player is right-clicking with an item (Does not work with offhand yet). Returns 1 if true, and 0 if false.
 - [holding(...)](https://github.com/fishcute/Celestial/wiki/Equations-and-Variables#holdingitem): Checks if the player is holding an item (Does not work with offhand yet). Returns 1 if true, and 0 if false.
 - [leftClickingWith(...)](https://github.com/fishcute/Celestial/wiki/Equations-and-Variables#leftclickingwithitem): Checks if the player is left-clicking with an item (Does not work with offhand yet). Returns 1 if true, and 0 if false.
